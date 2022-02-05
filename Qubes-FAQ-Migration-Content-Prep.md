@@ -1,6 +1,4 @@
-_— grabbed Sat 05 Feb, 11:53am PST —_
-
-## General
+### General
 | · | · |
 | --- | --- |
 | What is Qubes OS?                                                 | How often are new versions of Qubes released?       | 
@@ -13,8 +11,7 @@ _— grabbed Sat 05 Feb, 11:53am PST —_
 >
 > Sidenote: I (nina) feel it would be exhausting for the average user accustomed to internet standards of short-form writing, to have to read `Qubes OS` all the time instead of more simply `Qubes` in the list of questions and in the answers text. Hence, trying, intentionally, to only use it once in the first question up above—and then not at all, in most of the other questions... except when the question seems to necessitate it somehow.
 
-
-## Using Qubes
+### Using Qubes
 | · | · |
 | --- | --- |
 | How can I get Qubes?                             | Does Qubes allow multiple user accounts on one machine?   |
@@ -33,24 +30,38 @@ _— grabbed Sat 05 Feb, 11:53am PST —_
 | Aren't antivirus programs and firewalls enough?            |  ·  |
 >`2: condense "So what about Non Whonix qubes?" answer into this one`
 
+### Hardware
+| · | · |
+| --- | --- |
+| tbd                  |  tbd |
 
 ### Architecture
 | · | · |
 | --- | --- |
-| Why does Qubes use virtualization?                  |  Why passwordless sudo?
+| Why does Qubes use virtualization?                  |  Why passwordless sudo? 
 | Which virtualization modes do VMs use?              |
 | What's so special about Qubes' GUI virtualization?  |
 | Why does Qubes use Xen instead of KVM or another hypervisor?
 | What about this other/new (micro)kernel/hypervisor?
 
+## General
+—tbd—
+
+## Using Qubes
+—tbd—
+
 ## Security & Privacy
+—tbd—
+
+## Hardware
 
 ## Architecture
+**Q:** **Why Passwordless Sudo?**
 
-Why Passwordless Sudo?
-We have found that there's really no point in user/root isolation, because all the user data (and VM management interface) is already accessible from dom0 user level; so, there is nothing more to get from a dom0 root account. Read more about: [Passwordless root access in Qubes](https://www.qubes-os.org/doc/vm-sudo/)
+**A:** We have found that there's really no point in user/root isolation, because all the user data (and VM management interface) is already accessible from dom0 user level; so, there is nothing more to get from a dom0 root account. Read more about: [Passwordless root access in Qubes](https://www.qubes-os.org/doc/vm-sudo/)
 
 ---------
+_— Everything below this line, verbatim cut/pasted from the main repo on Sat 05 Feb, 11:53am PST —_
 
 ## General & Security
 
