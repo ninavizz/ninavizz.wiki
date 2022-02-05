@@ -1,4 +1,54 @@
-— grabbed Sat 05 Feb, 11:53am PST —
+_— grabbed Sat 05 Feb, 11:53am PST —_
+
+## General
+| · | · |
+| --- | --- |
+| What is Qubes OS?                                                 | I saw a video or read an article about a new feature. When will it be available? |
+| Why is OS security important?                                     | How often are there new versions of Qubes?       |
+| What is the main concept behind Qubes?                            | If this is free, how does Qubes make money?      |
+| How is Qubes unique among other device security solutions? `(1)`  | How often are there new versions of Qubes?       |
+| Is Qubes just another Linux distribution?                         | I have an idea, want to report a problem, or otherwise contribute  |
+| What do all these terms mean, I'm feeling lost                    | Is Joanna still working on Qubes? |
+> `1: condense "How is Qubes unique among..." answer, and "What about other approaches to security" answer`
+
+
+## Using Qubes
+| · | · |
+| --- | --- |
+| How can I get Qubes?                             | Does Qubes allow multiple user accounts on one machine?   |
+| What do I need to run Qubes?                     | I need help troubleshooting a problem   |
+| Do I have to know Linux to use Qubes?            | Are there tutorials or step-by-step guides?  |
+| What is "a qube" and why are they special?       | Why is dom0 so old?  |
+| How can I be assured a version is fully stable?  | Can I run applications like games, that require hardware acceleration? |
+
+### Security & Privacy
+| · | · |
+| --- | --- |
+| Why should I trust this website?                           |  Does Qubes use full disk encryption (FDE)?  |
+| Why doesn't this website have security Feature "x"?        |  How is Qubes affected by Xen Security Advisories (XSAs)?  |
+| How does Qubes OS provide security?                        |  What about safe languages and formally verified microkernels?  |
+| How does Qubes OS provide privacy? `(2)`                   |  What is a DMA attack?  |
+| Aren't antivirus programs and firewalls enough?            |  ·  |
+>`2: condense "So what about Non Whonix qubes?" answer into this one`
+
+
+### Architecture
+| · | · |
+| --- | --- |
+| Why does Qubes use virtualization?                  |  Why passwordless sudo?
+| Which virtualization modes do VMs use?              |
+| What's so special about Qubes' GUI virtualization?  |
+| Why does Qubes use Xen instead of KVM or another hypervisor?
+| What about this other/new (micro)kernel/hypervisor?
+
+## Security & Privacy
+
+## Architecture
+
+Why Passwordless Sudo?
+We have found that there's really no point in user/root isolation, because all the user data (and VM management interface) is already accessible from dom0 user level; so, there is nothing more to get from a dom0 root account. Read more about: [Passwordless root access in Qubes](https://www.qubes-os.org/doc/vm-sudo/)
+
+---------
 
 ## General & Security
 
