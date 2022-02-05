@@ -3,12 +3,12 @@ _— grabbed Sat 05 Feb, 11:53am PST —_
 ## General
 | · | · |
 | --- | --- |
-| What is Qubes OS?                                                 | I saw a video or read an article about a new feature. When will it be available? |
-| Why is OS security important?                                     | How often are there new versions of Qubes?       |
-| What is the main concept behind Qubes?                            | If this is free, how does Qubes make money?      |
-| How is Qubes unique among other device security solutions? `(1)`  | How often are there new versions of Qubes?       |
-| Is Qubes just another Linux distribution?                         | I have an idea, want to report a problem, or otherwise contribute  |
-| What do all these terms mean, I'm feeling lost                    | Is Joanna still working on Qubes? |
+| What is Qubes OS?                                                 | I saw a video or read an article about a new feature. When will it be available? | 
+| Why is OS security important?                                     | How often are there new versions of Qubes?               |
+| What is the main concept behind Qubes?                            | Is Qubes just another Linux distribution?                |
+| What is "a qube" and why are they special?                        | How often are there new versions of Qubes?               | 
+| How is Qubes unique among other security solutions? `(1)`         | Is Qubes really free? How do you pay people to make it?  |
+| What do all these terms mean, I'm feeling lost                    | I have an idea, want to report a problem, or otherwise contribute  |
 > `1: condense "How is Qubes unique among..." answer, and "What about other approaches to security" answer`
 
 
