@@ -3,8 +3,8 @@ _— grabbed Sat 05 Feb, 11:53am PST —_
 ## General
 | · | · |
 | --- | --- |
-| What is Qubes OS?                                                 | I saw a video or read an article about a new feature. When will it be available? | 
-| Why is OS security important?                                     | How often are there new versions of Qubes?               |
+| What is Qubes OS?                                                 | How often are new versions of Qubes released?       | 
+| Why is OS security important?                                     | I saw a video or read an article about a new feature. When will it be available?               |
 | What is the main concept behind Qubes?                            | Is Qubes just another Linux distribution?                |
 | What is "a qube" and why are they special?                        | How often are there new versions of Qubes?               | 
 | How is Qubes unique among other security solutions? `(1)`         | Is Qubes really free? How do you pay people to make it?  |
