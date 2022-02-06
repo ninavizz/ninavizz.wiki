@@ -16,11 +16,11 @@
 ### Security & Privacy
 | · | · |
 | --- | --- |
-| Why should I trust this website?                           |  Does Qubes use full disk encryption (FDE)?  |
-| Why doesn't this website have security Feature "x"?        |  How is Qubes affected by Xen Security Advisories (XSAs)?  |
-| How does Qubes OS provide security?                        |  What about safe languages and formally verified microkernels?  |
-| How does Qubes OS provide privacy? `(2)`                   |  What is a DMA attack?  |
-| Aren't antivirus programs and firewalls enough?            |  ·  |
+| Why should I trust this website?                           |  What does it mean to "Distrust The Infrastructure?"  |
+| Why doesn't this website have security Feature "x"?        |  Does Qubes use full disk encryption (FDE)?  |
+| How does Qubes OS provide security?                        |  How is Qubes affected by Xen Security Advisories (XSAs)?  |
+| How does Qubes OS provide privacy? `(2)`                   |  What about safe languages and formally verified microkernels?  |
+| Aren't antivirus programs and firewalls enough?            |  What is a DMA attack?  |
 >`2: condense "So what about Non Whonix qubes?" answer into this one`
 
 ### Using Qubes
@@ -95,7 +95,7 @@ Unfortunately, much of this comes down to simple resourcing availability. Our co
 `answer:`We'd love to have a date to report, but with our team as small as it is and kept on their toes addressing ongoing security needs, we never can say for certain. Often our estimates land horribly tardy, which dissappoints our users more than we are comfortable with. So, in the spirit of under-promise and over-deliver, we ask folks to patiently await an announcement, and to trust that we do deploy things we know our users are excited to get, just as soon as they are reliably stable (for dozens of hardware configurations, template versions, etc). `/nina`
 
 #### Is Qubes really free?
-`answer:` Qubes is free and open-source software. This means that everyone is free to use, copy, and change the software in any way. "Free" speaks to copyright and ownership concepts, and the freedom for any skilled coder to do anything they desire with code. Qubes is also free of charge to anyone that wants to download and use it. Invisible Things Lab GmbH is the business entity that maintains and licenses Qubes OS. The open source license Qubes OS is published under, is a YYYx123 license.
+`answer:` Qubes is free and open-source software. This means that everyone is free to use, copy, and change the software in any way. "Free" speaks to copyright and ownership concepts, and the freedom for any person to do anything they desire with code. Qubes is also free of charge to anyone that wants to download and use it, and no matter how they want to use it. Invisible Things Lab GmbH is the business entity that maintains and licenses Qubes OS. The open source license Qubes OS is published under, is a YYYx123 license.
 
 The source code for Qubes is also openly available, so that anyone can contribute to and audit it. Only the CTO of Invisible Things Lab has the _signing key_ to create certified packages for the public to download and install, so don't worry—it is a good thing that "just anyone" can audit and contribute to Qubes OS! Qubes is only possible, in fact, because of the large and generous community that contributes to building, auditing, and continually improving it. `/nina`
 
@@ -115,12 +115,17 @@ The source code for Qubes is also openly available, so that anyone can contribut
 `answer:`Absolutely! Qubes OS is currently funded by scores of "small monthly donors" via our page on Open Collective. In fact, these small sustaining donations really do add-up, and have made hiring occasional freelancers for QA, UX, and development help, an opportunity we could not otherwise afford. `needs more
 
 #### I want to bring Qubes to my business, but don't know how.
-`answer:`
+`answer:` —tbd—
 
 
 ## Security & Privacy
 #### Why should I trust this website?
-`answer:`
+`answer:` This website is hosted on [GitHub Pages](https://pages.github.com/) ([why?](#why-do-you-use-github)).
+Therefore, it is largely outside of our control.
+We don't consider this a problem, however, since we explicitly [distrust the infrastructure](#what-does-it-mean-to-distrust-the-infrastructure).
+For this reason, we don't think that anyone should place undue trust in the live version of this site on the Web.
+Instead, if you want to obtain your own trustworthy copy of this website in a secure way, you should clone our [website repo](https://github.com/QubesOS/qubesos.github.io), [verify the PGP signatures on the commits and/or tags](/security/verifying-signatures/#how-to-verify-signatures-on-git-repository-tags-and-commits) signed by the [doc-signing keys](https://github.com/QubesOS/qubes-secpack/tree/master/keys/doc-signing) (which indicates that the content has undergone [review](/doc/how-to-edit-the-documentation/#security)), then either [render the site on your local machine](https://github.com/QubesOS/qubesos.github.io/blob/master/README.md#instructions) or simply read the source, the vast majority of which was [intentionally written in Markdown so as to be readable as plain text for this very reason](/doc/documentation-style-guide/#markdown-conventions).
+We've gone to special effort to set all of this up so that no one has to trust the infrastructure and so that the contents of this website are maximally available and accessible. `/production-verbatim`
 
 #### Why doesn't this website have security Feature "x"?
 `answer:`
@@ -136,6 +141,11 @@ The source code for Qubes is also openly available, so that anyone can contribut
 
 #### Does Qubes use full disk encryption (FDE)?
 `answer:`
+
+#### What does it mean to "Distrust The Infrastructure?"
+A core tenet of the Qubes philosophy is “distrust the infrastructure,” where “the infrastructure” refers to things like hosting providers, CDNs, DNS services, package repositories, email servers, PGP keyservers, etc. As a project, we focus on securing endpoints instead of attempting to secure “the middle” (i.e., the infrastructure), since one of our primary goals is to free users from being forced to entrust their security to unknown third parties. Instead, our aim is for users to be required to trust as few entities as possible (ideally, only themselves and any known persons whom they voluntarily decide to trust).
+
+Users can never fully control all the infrastructure they rely upon, and they can never fully trust all the entities who do control it. Therefore, we believe the best solution is not to attempt to make the infrastructure trustworthy, but instead to concentrate on solutions that obviate the need to do so. We believe that many attempts to make the infrastructure appear trustworthy actually provide only the illusion of security and are ultimately a disservice to real users. Since we don’t want to encourage or endorse this, we make our distrust of the infrastructure explicit. `/production-verbatim`
 
 #### How is Qubes affected by Xen Security Advisories (XSAs)?
 `answer:`
