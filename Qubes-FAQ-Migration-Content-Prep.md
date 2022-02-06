@@ -1,12 +1,14 @@
 ### General
 | · | · |
 | --- | --- |
-| What is Qubes OS?                                                 | How often are new versions of Qubes released?       | 
-| Why is OS security important?                                     | I saw a video or read an article about a new feature. When will it be available?               |
-| What is the main concept behind Qubes?                            | Is Qubes just another Linux distribution?                |
-| What is "a qube" and why are they special?                        | How often are there new versions of Qubes?               | 
-| How is Qubes unique among other security solutions? `(1)`         | Is Qubes really free?   |
-| What do all these terms mean, I'm feeling lost                    | I have an idea, want to report a problem, or want to volunteer to contribute!  |
+| What is Qubes OS?                                               | I saw a video or read an article about a new feature. When will it be available?                    | 
+| Why is OS security important?                                   | Is Qubes really free?                                        |
+| What is the main concept behind Qubes?                          | I'd love to contribute, how can I get involved?              |                       
+| What is "a qube" and why are they special?                      | When will Qubes prioritize usability?                        | 
+| How is Qubes unique among other security solutions? `(1)`       | Can I pay to have a specific feature developed?              |
+| Is Qubes just another Linux distribution?                       | Can't Qubes just get venture funding?                        |
+| How often are new versions of Qubes released?                   | Would a small monthly donation help?                         | 
+| What do all these terms mean, I'm feeling lost...               | I want to bring Qubes to my business, but don't know how.    |
 > `1: condense "How is Qubes unique among..." answer, and "What about other approaches to security" answer`
 >
 > Sidenote: I (nina) feel it would be exhausting for the average user accustomed to internet standards of short-form writing, to have to read `Qubes OS` all the time instead of more simply `Qubes` in the list of questions and in the answers text. Hence, trying, intentionally, to only use it once in the first question up above—and then not at all, in most of the other questions... except when the question seems to necessitate it somehow.
@@ -15,7 +17,7 @@
 | · | · |
 | --- | --- |
 | How can I get Qubes?                             | Does Qubes allow multiple user accounts on one machine?   |
-| What do I need to run Qubes?                     | I need help troubleshooting a problem   |
+| What do I need to run Qubes?                     | I need help troubleshooting a problem...   |
 | Do I have to know Linux to use Qubes?            | Are there tutorials or step-by-step guides?  |
 | What is "a qube" and why are they special?       | Why is dom0 so old?  |
 | How can I be assured a version is fully stable?  | Can I run applications like games, that require hardware acceleration? |
@@ -33,16 +35,22 @@
 ### Hardware
 | · | · |
 | --- | --- |
-| tbd                  |  tbd |
+| What are the system requirements for Qubes?                   |  Is there a machine I can just go into a store and buy, that will work? |
+| Is there a list of hardware that is compatible with Qubes?   |  I can't find any hardware that I like—or, any that is compatible. Help? |
+| That's a lot! How important are each of those things?!        |  Can I install Qubes on a system without VT-x/AMD-V or VT-d/ADM-Vi/AMD IOMMU? |
+| Is there any certified hardware for Qubes?                    |  Why is VT-x/AMD-V important? |
+| How much  memory is recommended for Qubes?                    |  Why is VT-d/ADM-Vi/AMD IOMMU important? |
+| How much disk space does each qube require?                   |  tbd |
+| What are the system requirements for Qubes?                   |  tbd |
 
 ### Architecture
 | · | · |
 | --- | --- |
 | Why does Qubes use virtualization?                  |  Why passwordless sudo? 
-| Which virtualization modes do VMs use?              |
-| What's so special about Qubes' GUI virtualization?  |
-| Why does Qubes use Xen instead of KVM or another hypervisor?
-| What about this other/new (micro)kernel/hypervisor?
+| Which virtualization modes do VMs use?              | Do you recommend coreboot as an alternative to vendor BIOS? |
+| What's so special about Qubes' GUI virtualization?  | How does Qubes compared to using a "Live CD" OS?
+| Why does Qubes use Xen instead of KVM or another hypervisor?  | How does Qubes compare to running VMs in a conventional OS? |
+| What about this other/new (micro)kernel/hypervisor?  | How does Qubes compare to using a separate physical machine? |
 
 ## General
 —tbd—
