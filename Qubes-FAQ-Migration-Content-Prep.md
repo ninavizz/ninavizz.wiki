@@ -31,7 +31,7 @@
 | What is "a qube" and why are they special?       | Can I install Qubes in a virtual machine (e.g., on VMware)?  |
 | Are there tutorials or step-by-step guides? | . |
 
-### Hardware 
+### Hardware Requirements
 | · | · |
 | --- | --- |
 | What are the system requirements for Qubes?                   |  Is there a machine I can just go into a store and buy, that will work? |
@@ -48,7 +48,7 @@
 | Are there tutorials or step-by-step guides? | I installed software in a qube, and it’s gone after restarting. Why? |
 | Why does my network adapter not work? | I cannot get my keyboard layout settings to behave correctly? |
 | Why is Qubes so slow and how can I make it faster? | I tried to install a template, it says no match is found. Why? |
-| Fullscreen Firefox is frozen. | Why is dom0 so old?  |
+| Fullscreen Firefox is frozen. | xx  |
 | How do I play video files? | How do I run a Windows HVM in non-seamless mode (i.e., as a single window)? |
 | How can I get my keyboard layout settings to behave correctly? | I have weird graphics glitches like the screen turning partially black. |
 | Could you please make my preference the default? | · |
@@ -56,18 +56,18 @@
 ### Using Devices In Qubes
 | · | · |
 | --- | --- |
-| How do I access my external drive? | My encrypted drive doesn’t appear in a Debian qube. |
+| How do I access an external USB drive? | My encrypted drive doesn’t appear in a Debian qube. |
 | What is a "block device"? | I created a USB VM and assigned USB controllers to it. Now the USB VM won’t boot. |
 | Can I rename my devices in Qubes? | I assigned a PCI device to a qube, then unassigned it/shut down the qube. Why isn’t the device available in dom0? |
-| Can I set up devices to automatically attach when connected? | · |
+| Can I set up devices to automatically attach when connected? | How do I connect Bluetooth devices? |
 
 ### Updating Qubes
 | · | · |
 | --- | --- |
-| How do I access my external drive? | My encrypted drive doesn’t appear in a Debian qube. |
-| What is a "block device"? | I created a USB VM and assigned USB controllers to it. Now the USB VM won’t boot. |
-| Can I rename my devices in Qubes? | I assigned a PCI device to a qube, then unassigned it/shut down the qube. Why isn’t the device available in dom0? |
-| Can I set up devices to automatically attach when connected? | · |
+| Why is dom0 so old? | My dom0 and/or template update stalls when attempting to update via the GUI tool. What should I do? |
+| My qubes lost internet access after a template update. What should I do? | Where did all these new qubes come from that open and close and then disappear when running updates? |
+| How can I update my apps? | xx |
+| xx | xx |
 
 ### Architecture
 | · | · |
@@ -82,9 +82,12 @@
 | · | · |
 | --- | --- |
 | Why do you use GitHub? | Do you have a bug bounty program? |
-| My PR from 5 years ago never got merged... | tbd  |
-| When will Qubes prioritize usability?  | tbd  |
-| tbd  | tbd  |
+| When will Qubes prioritize usability? | Why does dom0 need to be 64-bit?  |
+| How do I submit a patch?  | Why don’t you fix upstream bugs that affect Qubes?  |
+| How can I request a feature?  | What is Qubes’ attitude toward changing guest distros?  |
+| How should I report a bug?  | What is the canonical way to detect Qubes VM?  |
+| I found an error in the docs, what do I do?  | Are there restrictions on the software that the Qubes developers are willing to use?  |
+| Is "x" thing compatible with "y" version? | Much, much more... |
 
 ## General
 #### Q: What is Qubes OS?
@@ -127,9 +130,6 @@ The source code for Qubes is also openly available, so that anyone can contribut
 
 #### I'd love to contribute, how can I get involved?
 `answer:`
-
-#### When will Qubes prioritize usability? 
-`answer:` (note: I get asked this in email semi-often and see it in the surveys a lot, so want to TL;DR that we do care, a lot, just—ohai priorities)
 
 #### Can I pay to have a specific feature developed?
 `answer:`
@@ -299,6 +299,27 @@ Third, GitHub is free of cost for us to use. We’d have to spend either time or
 
 We realize the chain of revenue and ownership and licensing all tied to GitHub's business, is problematic. We can spend time moving the management of Qubes Project to another platform, or we can spend time on the project itself. Our users have made it clear they'd prefer the later. Should a massive revenue windfall come upon us, rest assured we will likely prioritize this!
 `/nina, based on what was there already and various conversations`
+
+#### Question 
+`answer:` 
+
+#### Question 
+`answer:` 
+
+#### Question 
+`answer:` 
+
+#### Question 
+`answer:` 
+
+#### Question 
+`answer:` 
+
+#### Question 
+`answer:` 
+
+#### When will Qubes prioritize usability? 
+`answer:` (note: I get asked this in email semi-often and see it in the surveys a lot, so want to TL;DR that we do care, a lot, just—ohai priorities)
 
 
 ---------
