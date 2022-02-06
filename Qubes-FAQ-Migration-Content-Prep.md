@@ -13,15 +13,6 @@
 >
 > Sidenote: I (nina) feel it would be exhausting for the average user accustomed to internet standards of short-form writing, to have to read `Qubes OS` all the time instead of more simply `Qubes` in the list of questions and in the answers text. Hence, trying, intentionally, to only use it once in the first question up above—and then not at all, in most of the other questions... except when the question seems to necessitate it somehow.
 
-### Using Qubes
-| · | · |
-| --- | --- |
-| How can I get Qubes?                             | Does Qubes allow multiple user accounts on one machine?   |
-| What do I need to run Qubes?                     | I need help troubleshooting a problem...   |
-| Do I have to know Linux to use Qubes?            | Are there tutorials or step-by-step guides?  |
-| What is "a qube" and why are they special?       | Why is dom0 so old?  |
-| How can I be assured a version is fully stable?  | Can I run applications like games, that require hardware acceleration? |
-
 ### Security & Privacy
 | · | · |
 | --- | --- |
@@ -31,6 +22,15 @@
 | How does Qubes OS provide privacy? `(2)`                   |  What is a DMA attack?  |
 | Aren't antivirus programs and firewalls enough?            |  ·  |
 >`2: condense "So what about Non Whonix qubes?" answer into this one`
+
+### Using Qubes
+| · | · |
+| --- | --- |
+| How can I get Qubes?                             | Does Qubes allow multiple user accounts on one machine?   |
+| What do I need to run Qubes?                     | I need help troubleshooting a problem...   |
+| Do I have to know Linux to use Qubes?            | Are there tutorials or step-by-step guides?  |
+| What is "a qube" and why are they special?       | Why is dom0 so old?  |
+| How can I be assured a version is fully stable?  | Can I run applications like games, that require hardware acceleration? |
 
 ### Hardware
 | · | · |
@@ -52,8 +52,67 @@
 | Why does Qubes use Xen instead of KVM or another hypervisor?  | How does Qubes compare to running VMs in a conventional OS? |
 | What about this other/new (micro)kernel/hypervisor?  | How does Qubes compare to using a separate physical machine? |
 
+### Development
+| Why do you use GitHub? | Do you have a bug bounty program? |
+| My PR from 5 years ago never got merged... |   |
+
 ## General
-—tbd—
+#### Q: What is Qubes OS?
+`answer:` Qubes OS is a security-oriented, multi-environment operating system (OS). The most common operating systems today are Windows, Mac, and various flavors of Linux such as Ubuntu, Fedora, and Debian—each called a [distribution (or, "a distro").](https://en.wikipedia.org/wiki/Linux_distribution). It began in 2012 as a research project by Joanna Rutkowska, and is today maintained by Invisible Things Lab GmbH and published under a YYYx123 license. Today over 30,000 security enthusiasts, researchers, journalists, and human rights defenders around the world use Qubes OS. `/nina — existing answer felt incomplete and spoke to contradictory audiences`
+
+#### Why is OS security important?   
+`answer:` Most people use an operating system like Windows or macOS on their desktop and laptop computers. These OSes are popular because they tend to be easy to use and usually come pre-installed on the computers people buy. However, they present problems when it comes to security. For example, you might open an innocent-looking email attachment or website, not realizing that you’re actually allowing malware (malicious software) to run on your computer. Depending on what kind of malware it is, it might do anything from showing you unwanted advertisements to logging your keystrokes to taking over your entire computer. This could jeopardize all the information stored on or accessed by this computer, such as health records, confidential communications, or thoughts written in a private journal. Malware can also interfere with the activities you perform with your computer. For example, if you use your computer to conduct financial transactions, the malware might allow its creator to make fraudulent transactions in your name. `/production-verbatim`
+
+#### Q: What is the main concept behind Qubes? 
+`answer:` To deliver security on the “Security by [Compartmentalization](https://en.wikipedia.org/wiki/Compartmentalization_(information_security)) (or Isolation)” principle. `/production, with minor nina edits`
+
+#### Q: What is "a qube" and why are they special? 
+`answer:` Qubes OS is an operating system built out of securely-isolated compartments called _qubes_. For example, you might have a work qube, a personal qube, a banking qube, a web browsing qube, and so on. You can have as many qubes as you want! Most of the time, you’ll be using an app qube, which is a qube intended for running software programs like web browsers, email clients, and word processors. 
+
+Each app qube is based on another type of qube called a template. More than one qube can be based on the same template. Importantly, a qube cannot modify its template in any way. This means that, if a qube is ever compromised, its template and any other qubes based on that template will remain safe. This is what makes Qubes OS so secure. Even if an attack is successful, the damage is limited to a single qube. Continue reading about [Qubes OS Basics](https://www.qubes-os.org/doc/getting-started/#the-basics). `/verbatim, from ADW composed section on "Introduction > Getting Started" page`
+
+
+#### How is Qubes unique different from other security solutions?
+`answer:` In 2012, security researcher and Qubes OS founder Joanna Rutkowska, wrote: 
+> First, if you use Xorg or similar X-based server as your GUI server, and this is what nearly all Linux, and most of the other non-Windows OSes use, then you don't have any form of GUI-level isolation, which is essential for a desktop system. I wrote more about this surprising problem some time ago. Proper GUI-level isolation was one of the main goals for Qubes.
+
+> Second, all mainstream desktop OSes, such as Windows, Linux, BSD, even OSX, are all based on a monolithic kernels, which present a significant security problem. This is because a typical monolithic kernel of a contemporary desktop OS contains tens of millions of lines of code, and to make it worse, most of this code is reachable from (untrusted) applications via all sorts of APIs, making the attack surface on the kernel huge. And it requires just one successful kernel exploit to own the whole system, bypassing any security mechanisms that might have been built on top of it, such as SELinux, LXC, etc. [Continue Reading](https://blog.invisiblethings.org/2012/09/12/how-is-qubes-os-different-from.html)
+
+#### Is Qubes just another Linux distribution? 
+`answer:` If you really want to call it a distribution, then it’s more of a “Xen distribution” than a Linux one. But Qubes is much more than just Xen packaging. It has its own VM management infrastructure, with support for template VMs, centralized VM updating, etc. It also has a very unique GUI virtualization infrastructure. `/production-verbatim`
+
+#### How often are new versions of Qubes released?
+`answer:`
+
+#### What do all these terms mean, I'm feeling lost... 
+`answer:`
+
+#### I saw a video or read an article about a new feature. When will it be available?
+`answer:`
+
+#### Is Qubes really free?
+`answer:` Qubes is free and open-source software. This means that everyone is free to use, copy, and change the software in any way. "Free" speaks to copyright and ownership concepts, and the freedom for any skilled coder to do anything they desire with code. Qubes is also free of charge to anyone that wants to download and use it. Invisible Things Lab GmbH is the business entity that maintains and licenses Qubes OS. The open source license Qubes OS is published under, is a YYYx123 license.
+
+The source code for Qubes is also openly available, so that anyone can contribute to and audit it. Only the CTO of Invisible Things Lab has the _signing key_ to create certified packages for the public to download and install, so don't worry—it is a good thing that "just anyone" can audit and contribute to Qubes OS! Qubes is only possible, in fact, because of the large and generous community that contributes to building, auditing, and continually improving it. `/nina`
+
+#### I'd love to contribute, how can I get involved?
+`answer:`
+
+#### When will Qubes prioritize usability? 
+`answer:`
+
+#### Can I pay to have a specific feature developed?
+`answer:`
+
+#### Can't Qubes just get venture funding?
+`answer:`
+
+#### Would a small monthly donation help?
+`answer:`
+
+#### I want to bring Qubes to my business, but don't know how.
+`answer:`
+
 
 ## Using Qubes
 —tbd—
@@ -67,6 +126,17 @@
 **Q:** **Why Passwordless Sudo?**
 
 **A:** We have found that there's really no point in user/root isolation, because all the user data (and VM management interface) is already accessible from dom0 user level; so, there is nothing more to get from a dom0 root account. Read more about: [Passwordless root access in Qubes](https://www.qubes-os.org/doc/vm-sudo/)
+
+## Development
+
+#### Why do you use GitHub?
+`answer:` First and foremost: We've been here for years, and we're a tiny team stretched very lean. Second, we [distrust the infrastructure](https://www.qubes-os.org/faq/#what-does-it-mean-to-distrust-the-infrastructure), including GitHub (though there [are aspects](https://github.com/QubesOS/qubes-issues/issues/3958) we’re still working on).
+
+Third, GitHub is free of cost for us to use. We’d have to spend either time or money to migrate to GitLab, or to another solution. Right now, for better and for worse, we do not have either the time or money to do that. GitHub also has low admin/overhead requirements, which is important given how little time we have to spare.
+
+We realize the chain of revenue and ownership and licensing all tied to GitHub's business, is problematic. We can spend time moving the management of Qubes Project to another platform, or we can spend time on the project itself. Our users have made it clear they'd prefer the later. Should a massive revenue windfall come upon us, rest assured we will likely prioritize this!
+`/nina, based on what was there already and various conversations`
+
 
 ---------
 _— Everything below this line, verbatim cut/pasted from the main repo on Sat 05 Feb, 11:53am PST —_
