@@ -1,10 +1,12 @@
+NOTE: The below is very in-progress. It is only the content & content ordering, intended to display on a page that would be styled to [this Figma prototype.](https://www.figma.com/proto/oMjfKRg1Vjc8NeRF11j2rU/2021-Site-Improvements?page-id=656%3A1391&node-id=784%3A2550&viewport=241%2C48%2C0.5&scaling=scale-down&starting-point-node-id=656%3A1398).
+
 ### General
 | · | · |
 | --- | --- |
 | What is Qubes OS?                                               | Is Qubes really free?        |
 | Why is OS security important?                                   | I'd love to contribute, how can I get involved?      |
 | What is the main concept behind Qubes?                          | I saw a video or read an article about a new feature. When will it be available? |
-| How is Qubes unique among other security solutions? `(1)`       | Could small monthly donations help?        |                       
+| How is Qubes unique among other security solutions? `(1)`       | How many people really use Qubes? |                       
 | Is Qubes just another Linux distribution?               | Can I pay to have a specific feature developed?    | 
 | What is "a qube" and why are they special?              | Can't Qubes just get venture funding?              |
 | What do all these terms mean, I'm feeling lost...       | I want to bring Qubes to my business, but don't know how.  |
@@ -29,7 +31,7 @@
 | What is a terminal?                              | Can I run applications like games, that require hardware acceleration?  |
 | Do I have to know Linux to use Qubes?            | Are there tutorials or step-by-step guides?  |
 | What is "a qube" and why are they special?       | Can I install Qubes in a virtual machine (e.g., on VMware)?  |
-| Are there tutorials or step-by-step guides? | . |
+| Are there tutorials or step-by-step guides? | xx |
 
 ### Hardware Requirements
 | · | · |
@@ -86,8 +88,8 @@
 | How do I submit a patch?  | Why don’t you fix upstream bugs that affect Qubes?  |
 | How can I request a feature?  | What is Qubes’ attitude toward changing guest distros?  |
 | How should I report a bug?  | What is the canonical way to detect Qubes VM?  |
-| I found an error in the docs, what do I do?  | Are there restrictions on the software that the Qubes developers are willing to use?  |
-| Is "x" thing compatible with "y" version? | Much, much more... |
+| I found an error in the docs, what do I do?  | Is "x" thing compatible with "y" version?  |
+| Are there restrictions on the software that the Qubes developers are willing to use? | Much, much more... |
 
 ## General
 #### Q: What is Qubes OS?
@@ -123,6 +125,9 @@ Unfortunately, much of this comes down to simple resourcing availability. Our co
 #### I saw a video or read an article about a cool new feature. When will it be available?
 `answer:`We'd love to have a date to report, but with our team as small as it is and kept on their toes addressing ongoing security needs, we never can say for certain. Often our estimates land horribly tardy, which dissappoints our users more than we are comfortable with. So, in the spirit of under-promise and over-deliver, we ask folks to patiently await an announcement, and to trust that we do deploy things we know our users are excited to get, just as soon as they are reliably stable (for dozens of hardware configurations, template versions, etc). `/nina`
 
+#### How many people really use Qubes? 
+`answer:` Upwards of 40,000 users are estimtated to be using Qubes, as of 2022. We track the number of unique IPv4 addresses that connect to the Qubes update servers each month, and have a formula for estimating the number of Tor users doing the same through Whonix. Our methodology is explained in further detail on our [Statistics page](https://www.qubes-os.org/statistics/).
+
 #### Is Qubes really free?
 `answer:` Qubes is free and open-source software. This means that everyone is free to use, copy, and change the software in any way. "Free" speaks to copyright and ownership concepts, and the freedom for any person to do anything they desire with source code. Qubes is also free of charge to anyone that wants to download and use it, and no matter how they want to use it. Invisible Things Lab GmbH is the business entity that maintains and licenses Qubes OS. The open source license Qubes OS is published under, is a YYYx123 license.
 
@@ -137,21 +142,13 @@ The source code for Qubes is also openly available, so that anyone can contribut
 #### Can't Qubes just get venture funding?
 `answer:`
 
-#### Would a small monthly donation help?
-`answer:`Absolutely! Qubes OS is currently funded by scores of "small monthly donors" via our page on Open Collective. In fact, these small sustaining donations really do add-up, and have made hiring occasional freelancers for QA, UX, and development help, an opportunity we could not otherwise afford. `needs more
-
-#### I want to bring Qubes to my business, but don't know how.
+#### I want to bring Qubes into my business, but don't know how.
 `answer:` —tbd—
 
 
 ## Security & Privacy
 #### Why should I trust this website?
-`answer:` This website is hosted on [GitHub Pages](https://pages.github.com/) ([why?](#why-do-you-use-github)).
-Therefore, it is largely outside of our control.
-We don't consider this a problem, however, since we explicitly [distrust the infrastructure](#what-does-it-mean-to-distrust-the-infrastructure).
-For this reason, we don't think that anyone should place undue trust in the live version of this site on the Web.
-Instead, if you want to obtain your own trustworthy copy of this website in a secure way, you should clone our [website repo](https://github.com/QubesOS/qubesos.github.io), [verify the PGP signatures on the commits and/or tags](/security/verifying-signatures/#how-to-verify-signatures-on-git-repository-tags-and-commits) signed by the [doc-signing keys](https://github.com/QubesOS/qubes-secpack/tree/master/keys/doc-signing) (which indicates that the content has undergone [review](/doc/how-to-edit-the-documentation/#security)), then either [render the site on your local machine](https://github.com/QubesOS/qubesos.github.io/blob/master/README.md#instructions) or simply read the source, the vast majority of which was [intentionally written in Markdown so as to be readable as plain text for this very reason](/doc/documentation-style-guide/#markdown-conventions).
-We've gone to special effort to set all of this up so that no one has to trust the infrastructure and so that the contents of this website are maximally available and accessible. `/production-verbatim`
+`answer:` —— `/production-verbatim`
 
 #### Why doesn't this website have security Feature "x"?
 `answer:`
@@ -300,26 +297,44 @@ Third, GitHub is free of cost for us to use. We’d have to spend either time or
 We realize the chain of revenue and ownership and licensing all tied to GitHub's business, is problematic. We can spend time moving the management of Qubes Project to another platform, or we can spend time on the project itself. Our users have made it clear they'd prefer the later. Should a massive revenue windfall come upon us, rest assured we will likely prioritize this!
 `/nina, based on what was there already and various conversations`
 
-#### Question 
-`answer:` 
-
-#### Question 
-`answer:` 
-
-#### Question 
-`answer:` 
-
-#### Question 
-`answer:` 
-
-#### Question 
-`answer:` 
-
-#### Question 
-`answer:` 
-
 #### When will Qubes prioritize usability? 
 `answer:` (note: I get asked this in email semi-often and see it in the surveys a lot, so want to TL;DR that we do care, a lot, just—ohai priorities)
+
+#### How do I submit a patch? 
+`answer:` 
+
+#### How can I request a feature?
+`answer:` 
+
+#### How should I report a bug?
+`answer:` 
+
+#### I found an error in the docs, should I correct it?
+`answer:`  
+
+#### Do you have a bug bounty program? 
+`answer:` 
+
+#### Why does dom0 need to be 64-bit? 
+`answer:` 
+
+#### Why don’t you fix upstream bugs that affect Qubes? 
+`answer:` 
+
+#### What is Qubes’ attitude toward changing guest distros?
+`answer:` 
+
+#### What is the canonical way to detect Qubes VM? 
+`answer:` 
+
+#### Are there restrictions on the software that the Qubes developers are willing to use? 
+`answer:` 
+
+#### Is "x" thing compatible with "y" version? 
+`answer:` 
+
+#### ...and much, much more! 
+`answer:` 
 
 
 ---------
