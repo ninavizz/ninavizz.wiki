@@ -53,8 +53,12 @@
 | What about this other/new (micro)kernel/hypervisor?  | How does Qubes compare to using a separate physical machine? |
 
 ### Development
+| · | · |
+| --- | --- |
 | Why do you use GitHub? | Do you have a bug bounty program? |
-| My PR from 5 years ago never got merged... |   |
+| My PR from 5 years ago never got merged... | tbd  |
+| tbd  | tbd  |
+| tbd  | tbd  |
 
 ## General
 #### Q: What is Qubes OS?
