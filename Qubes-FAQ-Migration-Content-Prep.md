@@ -4,7 +4,7 @@
 | [What is Qubes OS?](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#q-what-is-qubes-os)                                               | I saw a video or read an article about a new feature. When will it be available?                    | 
 | Why is OS security important?                                   | Is Qubes really free?                                        |
 | What is the main concept behind Qubes?                          | I'd love to contribute, how can I get involved?              |                       
-| What is "a qube" and why are they special?                      | When will Qubes prioritize usability?                        | 
+| .                      | When will Qubes prioritize usability?                        | 
 | How is Qubes unique among other security solutions? `(1)`       | Can I pay to have a specific feature developed?              |
 | Is Qubes just another Linux distribution?                       | Can't Qubes just get venture funding?                        |
 | How often are new versions of Qubes released?                   | Would a small monthly donation help?                         | 
@@ -41,7 +41,7 @@
 | Is there any certified hardware for Qubes?                    |  Why is VT-x/AMD-V important? |
 | How much  memory is recommended for Qubes?                    |  Why is VT-d/ADM-Vi/AMD IOMMU important? |
 | How much disk space does each qube require?                   |  tbd |
-| What are the system requirements for Qubes?                   |  tbd |
+
 
 ### Architecture
 | · | · |
@@ -67,12 +67,6 @@ The most common operating systems today are Windows, Mac, and various flavors of
 
 #### Q: What is the main concept behind Qubes? 
 `answer:` To deliver security on the “Security by [Compartmentalization](https://en.wikipedia.org/wiki/Compartmentalization_(information_security)) (or Isolation)” principle. `/production, with minor nina edits`
-
-#### Q: What is "a qube" and why are they special? 
-`answer:` Qubes OS is an operating system built out of securely-isolated compartments called _qubes_. For example, you might have a work qube, a personal qube, a banking qube, a web browsing qube, and so on. You can have as many qubes as you want! Most of the time, you’ll be using an app qube, which is a qube intended for running software programs like web browsers, email clients, and word processors. 
-
-Each app qube is based on another type of qube called a template. More than one qube can be based on the same template. Importantly, a qube cannot modify its template in any way. This means that, if a qube is ever compromised, its template and any other qubes based on that template will remain safe. This is what makes Qubes OS so secure. Even if an attack is successful, the damage is limited to a single qube. Continue reading about [Qubes OS Basics](https://www.qubes-os.org/doc/getting-started/#the-basics). `/verbatim, from ADW composed section on "Introduction > Getting Started" page`
-
 
 #### How is Qubes unique different from other security solutions?
 `answer:` In 2012, security researcher and Qubes OS founder Joanna Rutkowska, wrote: 
@@ -120,40 +114,141 @@ The source code for Qubes is also openly available, so that anyone can contribut
 `answer:`
 
 
-## Using Qubes
-#### A question is asked, here
-`answer:`
-
-#### A question is asked, here
-`answer:`
-
-#### A question is asked, here
-`answer:`
-
-#### A question is asked, here
-`answer:`
-
-#### A question is asked, here
-`answer:`
-
-#### A question is asked, here
-`answer:`
-
-#### A question is asked, here
-`answer:`
-
-#### A question is asked, here
-`answer:`
-
 ## Security & Privacy
-—tbd—
+#### Why should I trust this website?
+`answer:`
+
+#### Why doesn't this website have security Feature "x"?
+`answer:`
+
+#### How does Qubes OS provide security?
+`answer:`
+
+#### How does Qubes OS provide privacy?
+`answer:`
+
+#### Aren't antivirus programs and firewalls enough?
+`answer:`
+
+#### Does Qubes use full disk encryption (FDE)?
+`answer:`
+
+#### How is Qubes affected by Xen Security Advisories (XSAs)?
+`answer:`
+
+#### What about safe languages and formally verified microkernels?
+`answer:`
+
+#### What is a DMA attack?
+`answer:`
+
+
+## Using Qubes
+#### How can I get Qubes?
+`answer:`
+
+#### What do I need to run Qubes?
+`answer:`
+
+#### Do I have to know Linux to use Qubes?
+`answer:`
+
+#### Q: What is "a qube" and why are they special? 
+`answer:` Qubes OS is an operating system built out of securely-isolated compartments called _qubes_. For example, you might have a work qube, a personal qube, a banking qube, a web browsing qube, and so on. You can have as many qubes as you want! Most of the time, you’ll be using an app qube, which is a qube intended for running software programs like web browsers, email clients, and word processors. 
+
+Each app qube is based on another type of qube called a template. More than one qube can be based on the same template. Importantly, a qube cannot modify its template in any way. This means that, if a qube is ever compromised, its template and any other qubes based on that template will remain safe. This is what makes Qubes OS so secure. Even if an attack is successful, the damage is limited to a single qube. Continue reading about [Qubes OS Basics](https://www.qubes-os.org/doc/getting-started/#the-basics). `/verbatim, from ADW composed section on "Introduction > Getting Started" page`
+
+#### How can I be assured a version is fully stable?
+`answer:`
+
+#### Does Qubes allow multiple user accounts on one machine?
+`answer:`
+
+#### I need help troubleshooting a problem...
+`answer:`
+
+#### Are there tutorials or step-by-step guides?
+`answer:`
+
+#### Why is dom0 so old?
+`answer:`
+
+#### Can I run applications like games, that require hardware acceleration?
+`answer:`
 
 ## Hardware
+#### What are the system requirements for Qubes?
+`answer:`
+
+#### Is there a list of hardware that is compatible with Qubes?
+`answer:`
+
+#### That's a lot! How important are each of those things?!
+`answer:`
+
+#### Is there any certified hardware for Qubes?
+`answer:`
+
+#### How much memory is recommended for Qubes?
+`answer:`
+
+#### How much disk space does each qube require?
+`answer:`
+
+#### Is there a machine I can just go into a store and buy, that will work?
+`answer:`
+
+#### I can't find any hardware that I like—or, any that is compatible. Help?
+`answer:`
+
+#### Can I install Qubes on a system without VT-x/AMD-V or VT-d/ADM-Vi/AMD IOMMU?
+`answer:`
+
+#### Why is VT-x/AMD-V important?
+`answer:`
+
+#### Why is VT-d/ADM-Vi/AMD IOMMU important?
+`answer:`
+
 
 ## Architecture
-**Q:** **Why Passwordless Sudo?**
+#### Why does Qubes use virtualization?
+`answer:` We believe that this is currently the only practically viable approach to implementing strong isolation while simultaneously providing compatibility with existing applications and drivers.
 
-**A:** We have found that there's really no point in user/root isolation, because all the user data (and VM management interface) is already accessible from dom0 user level; so, there is nothing more to get from a dom0 root account. Read more about: [Passwordless root access in Qubes](https://www.qubes-os.org/doc/vm-sudo/)
+#### Which virtualization modes do VMs use?
+`answer:` An overview of Qubes' VM virtualization modes:
+
+VM type                                    | Mode |
+------------------------------------------ | ---- |
+Default VMs without PCI devices (most VMs) | PVH  |
+Default VMs with PCI devices               | HVM  |
+Stub domains - Default VMs w/o PCI devices | N/A  |
+Stub domains - Default VMs w/ PCI devices  | PV   |
+Stub domains - HVMs                        | PV   |
+
+#### What's so special about Qubes' GUI virtualization?
+`answer:` We have designed the GUI virtualization subsystem with two primary goals: security and performance. Our GUI infrastructure introduces only about 2,500 lines of C code (LOC) into the privileged domain (Dom0), which is very little, and thus leaves little space for bugs and potential attacks. At the same time, due to the smart use of Xen shared memory, our GUI implementation is very efficient, so most virtualized applications really feel as if they were executed natively.
+
+#### Why does Qubes use Xen instead of KVM or another hypervisor?
+`answer:` We believe the Xen architecture allows for the creation of more secure systems (i.e. with a much smaller TCB, which translates to a smaller attack surface). In 2010 Joanna wrote about this in her [Architecture Specification document](https://www.qubes-os.org/attachment/doc/arch-spec-0.3.pdf) for Qubes 0.3 Alpha. `/ouch. Should Marek update? If not, someone else should compose a sentence explaining why it still stands, or affirming that it still stands. Especially if there are worries about Xen ceasing or something?`
+
+#### What about this other/new (micro)kernel/hypervisor?
+`answer:` _— Oh dear. The existing answer is painfully out of date. —_
+
+#### Why Passwordless Sudo?
+`answer:` We have found that there's really no point in user/root isolation, because all the user data (and VM management interface) is already accessible from dom0 user level; so, there is nothing more to get from a dom0 root account. Read more about: [Passwordless root access in Qubes](https://www.qubes-os.org/doc/vm-sudo/) `/nina: just putting a link for a user to click on, instead of a TL;DR of an answer and then the link, is a sucky experience for users; for many the TL;DR does just fine`
+
+#### Do you recommend coreboot as an alternative to vendor BIOS?
+`answer:`
+
+#### How does Qubes compared to using a "Live CD" OS?
+`answer:`
+
+#### How does Qubes compare to running VMs in a conventional OS?
+`answer:`
+
+#### How does Qubes compare to using a separate physical machine?
+`answer:`
 
 ## Development
 
