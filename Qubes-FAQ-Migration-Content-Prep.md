@@ -1,14 +1,15 @@
 ### General
 | · | · |
 | --- | --- |
-| [What is Qubes OS?](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#q-what-is-qubes-os)                                               | I saw a video or read an article about a new feature. When will it be available?                    | 
-| Why is OS security important?                                   | Is Qubes really free?                                        |
-| What is the main concept behind Qubes?                          | I'd love to contribute, how can I get involved?              |                       
-| .                      | When will Qubes prioritize usability?                        | 
-| How is Qubes unique among other security solutions? `(1)`       | Can I pay to have a specific feature developed?              |
-| Is Qubes just another Linux distribution?                       | Can't Qubes just get venture funding?                        |
-| How often are new versions of Qubes released?                   | Would a small monthly donation help?                         | 
-| What do all these terms mean, I'm feeling lost...               | I want to bring Qubes to my business, but don't know how.    |
+| What is Qubes OS?                                               | How often are new versions of Qubes released?          |
+| Why is OS security important?                                   | Is Qubes really free?   |
+| What is the main concept behind Qubes?                          | I'd love to contribute, how can I get involved?         |
+| What is the main concept behind Qubes?                          | I saw a video or read an article about a new feature. When will it be available?    |                       
+| How is Qubes unique among other security solutions? `(1)`       | Could small monthly donations help?  | 
+| Is Qubes just another Linux distribution?                       | Can I pay to have a specific feature developed?              |
+| ...                                                           | Can't Qubes just get venture funding?                        |
+| What is "a qube" and why are they special?                    | I want to bring Qubes to my business, but don't know how.      | 
+| What do all these terms mean, I'm feeling lost...               | ..    |
 > `1: condense "How is Qubes unique among..." answer, and "What about other approaches to security" answer`
 >
 > Sidenote: I (nina) feel it would be exhausting for the average user accustomed to internet standards of short-form writing, to have to read `Qubes OS` all the time instead of more simply `Qubes` in the list of questions and in the answers text. Hence, trying, intentionally, to only use it once in the first question up above—and then not at all, in most of the other questions... except when the question seems to necessitate it somehow.
@@ -23,16 +24,45 @@
 | Aren't antivirus programs and firewalls enough?            |  What is a DMA attack?  |
 >`2: condense "So what about Non Whonix qubes?" answer into this one`
 
-### Using Qubes
+### Getting Started With Qubes
 | · | · |
 | --- | --- |
 | How can I get Qubes?                             | Does Qubes allow multiple user accounts on one machine?   |
-| What do I need to run Qubes?                     | I need help troubleshooting a problem...   |
+| What do I need to run Qubes?                     | Can I install Qubes OS together with other operating system (dual-boot/multi-boot)? |
+| What is a terminal?                              | Can I run applications like games, that require hardware acceleration?  |
 | Do I have to know Linux to use Qubes?            | Are there tutorials or step-by-step guides?  |
-| What is "a qube" and why are they special?       | Why is dom0 so old?  |
-| How can I be assured a version is fully stable?  | Can I run applications like games, that require hardware acceleration? |
+| What is "a qube" and why are they special?       | Can I install Qubes in a virtual machine (e.g., on VMware)?  |
+| Are there tutorials or step-by-step guides? | . |
 
-### Hardware
+### Using Qubes
+| · | · |
+| --- | --- |
+| I need help troubleshooting a problem...   | I see a “Failed to start Load Kernel Modules” message on boot |
+| Are there tutorials or step-by-step guides? | I installed software in a qube, and it’s gone after restarting. Why? |
+| Why does my network adapter not work? | I cannot get my keyboard layout settings to behave correctly? |
+| Why is Qubes so slow and how can I make it faster? | I tried to install a template, it says no match is found. Why? |
+| Fullscreen Firefox is frozen. | Why is dom0 so old?  |
+| How do I play video files? | How do I run a Windows HVM in non-seamless mode (i.e., as a single window)? |
+| How can I get my keyboard layout settings to behave correctly? | I have weird graphics glitches like the screen turning partially black. |
+| Could you please make my preference the default? | · |
+
+### Using Devices In Qubes
+| · | · |
+| --- | --- |
+| How do I access my external drive? | My encrypted drive doesn’t appear in a Debian qube. |
+| What is a "block device"? | I created a USB VM and assigned USB controllers to it. Now the USB VM won’t boot. |
+| Can I rename my devices in Qubes? | I assigned a PCI device to a qube, then unassigned it/shut down the qube. Why isn’t the device available in dom0? |
+| Can I set up devices to automatically attach when connected? | · |
+
+### Updates
+| · | · |
+| --- | --- |
+| How do I access my external drive? | My encrypted drive doesn’t appear in a Debian qube. |
+| What is a "block device"? | I created a USB VM and assigned USB controllers to it. Now the USB VM won’t boot. |
+| Can I rename my devices in Qubes? | I assigned a PCI device to a qube, then unassigned it/shut down the qube. Why isn’t the device available in dom0? |
+| Can I set up devices to automatically attach when connected? | · |
+
+### Hardware 
 | · | · |
 | --- | --- |
 | What are the system requirements for Qubes?                   |  Is there a machine I can just go into a store and buy, that will work? |
@@ -57,7 +87,7 @@
 | --- | --- |
 | Why do you use GitHub? | Do you have a bug bounty program? |
 | My PR from 5 years ago never got merged... | tbd  |
-| tbd  | tbd  |
+| When will Qubes prioritize usability?  | tbd  |
 | tbd  | tbd  |
 
 ## General
@@ -95,7 +125,7 @@ Unfortunately, much of this comes down to simple resourcing availability. Our co
 `answer:`We'd love to have a date to report, but with our team as small as it is and kept on their toes addressing ongoing security needs, we never can say for certain. Often our estimates land horribly tardy, which dissappoints our users more than we are comfortable with. So, in the spirit of under-promise and over-deliver, we ask folks to patiently await an announcement, and to trust that we do deploy things we know our users are excited to get, just as soon as they are reliably stable (for dozens of hardware configurations, template versions, etc). `/nina`
 
 #### Is Qubes really free?
-`answer:` Qubes is free and open-source software. This means that everyone is free to use, copy, and change the software in any way. "Free" speaks to copyright and ownership concepts, and the freedom for any person to do anything they desire with code. Qubes is also free of charge to anyone that wants to download and use it, and no matter how they want to use it. Invisible Things Lab GmbH is the business entity that maintains and licenses Qubes OS. The open source license Qubes OS is published under, is a YYYx123 license.
+`answer:` Qubes is free and open-source software. This means that everyone is free to use, copy, and change the software in any way. "Free" speaks to copyright and ownership concepts, and the freedom for any person to do anything they desire with source code. Qubes is also free of charge to anyone that wants to download and use it, and no matter how they want to use it. Invisible Things Lab GmbH is the business entity that maintains and licenses Qubes OS. The open source license Qubes OS is published under, is a YYYx123 license.
 
 The source code for Qubes is also openly available, so that anyone can contribute to and audit it. Only the CTO of Invisible Things Lab has the _signing key_ to create certified packages for the public to download and install, so don't worry—it is a good thing that "just anyone" can audit and contribute to Qubes OS! Qubes is only possible, in fact, because of the large and generous community that contributes to building, auditing, and continually improving it. `/nina`
 
@@ -103,7 +133,7 @@ The source code for Qubes is also openly available, so that anyone can contribut
 `answer:`
 
 #### When will Qubes prioritize usability? 
-`answer:`
+`answer:` (note: I get asked this in email semi-often and see it in the surveys a lot, so want to TL;DR that we do care, a lot, just—ohai priorities)
 
 #### Can I pay to have a specific feature developed?
 `answer:`
