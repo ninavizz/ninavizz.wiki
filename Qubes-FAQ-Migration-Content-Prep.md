@@ -11,8 +11,6 @@
 | What is "a qube" and why are they special?                    | I want to bring Qubes to my business, but don't know how.      | 
 | What do all these terms mean, I'm feeling lost...               | ..    |
 > `1: condense "How is Qubes unique among..." answer, and "What about other approaches to security" answer`
->
-> Sidenote: I (nina) feel it would be exhausting for the average user accustomed to internet standards of short-form writing, to have to read `Qubes OS` all the time instead of more simply `Qubes` in the list of questions and in the answers text. Hence, trying, intentionally, to only use it once in the first question up above—and then not at all, in most of the other questions... except when the question seems to necessitate it somehow.
 
 ### Security & Privacy
 | · | · |
@@ -34,6 +32,16 @@
 | What is "a qube" and why are they special?       | Can I install Qubes in a virtual machine (e.g., on VMware)?  |
 | Are there tutorials or step-by-step guides? | . |
 
+### Hardware 
+| · | · |
+| --- | --- |
+| What are the system requirements for Qubes?                   |  Is there a machine I can just go into a store and buy, that will work? |
+| Is there a list of hardware that is compatible with Qubes?   |  I can't find any hardware that I like—or, any that is compatible. Help? |
+| That's a lot! How important are each of those things?!        |  Can I install Qubes on a system without VT-x/AMD-V or VT-d/ADM-Vi/AMD IOMMU? |
+| Is there any certified hardware for Qubes?                    |  Why is VT-x/AMD-V important? |
+| How much  memory is recommended for Qubes?                    |  Why is VT-d/ADM-Vi/AMD IOMMU important? |
+| How much disk space does each qube require?                   |  tbd |
+
 ### Using Qubes
 | · | · |
 | --- | --- |
@@ -54,24 +62,13 @@
 | Can I rename my devices in Qubes? | I assigned a PCI device to a qube, then unassigned it/shut down the qube. Why isn’t the device available in dom0? |
 | Can I set up devices to automatically attach when connected? | · |
 
-### Updates
+### Updating Qubes
 | · | · |
 | --- | --- |
 | How do I access my external drive? | My encrypted drive doesn’t appear in a Debian qube. |
 | What is a "block device"? | I created a USB VM and assigned USB controllers to it. Now the USB VM won’t boot. |
 | Can I rename my devices in Qubes? | I assigned a PCI device to a qube, then unassigned it/shut down the qube. Why isn’t the device available in dom0? |
 | Can I set up devices to automatically attach when connected? | · |
-
-### Hardware 
-| · | · |
-| --- | --- |
-| What are the system requirements for Qubes?                   |  Is there a machine I can just go into a store and buy, that will work? |
-| Is there a list of hardware that is compatible with Qubes?   |  I can't find any hardware that I like—or, any that is compatible. Help? |
-| That's a lot! How important are each of those things?!        |  Can I install Qubes on a system without VT-x/AMD-V or VT-d/ADM-Vi/AMD IOMMU? |
-| Is there any certified hardware for Qubes?                    |  Why is VT-x/AMD-V important? |
-| How much  memory is recommended for Qubes?                    |  Why is VT-d/ADM-Vi/AMD IOMMU important? |
-| How much disk space does each qube require?                   |  tbd |
-
 
 ### Architecture
 | · | · |
