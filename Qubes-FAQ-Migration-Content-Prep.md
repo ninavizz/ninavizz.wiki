@@ -10,7 +10,7 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 | Is Qubes just another Linux distribution?               | Can I pay to have a specific feature developed?    | 
 | What is "a qube" and why are they special?              | Can't Qubes just get venture funding?              |
 | What do all these terms mean, I'm feeling lost...       | I want to bring Qubes to my business, but don't know how.  |
-| How often are new versions of Qubes released?           | ..  | 
+| How often are new versions of Qubes released?           | xx  | 
 > `1: condense "How is Qubes unique among..." answer, and "What about other approaches to security" answer`
 
 ### Security & Privacy
@@ -53,7 +53,7 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 | Fullscreen Firefox is frozen. | xx  |
 | How do I play video files? | How do I run a Windows HVM in non-seamless mode (i.e., as a single window)? |
 | How can I get my keyboard layout settings to behave correctly? | I have weird graphics glitches like the screen turning partially black. |
-| Could you please make my preference the default? | · |
+| <strike>Could you please make my preference the default?</strike> | xx |
 
 ### Using Devices In Qubes
 | · | · |
@@ -181,36 +181,46 @@ Users can never fully control all the infrastructure they rely upon, and they ca
 
 
 ## Using Qubes
-#### How can I get Qubes?
-`answer:`
-
-#### What do I need to run Qubes?
-`answer:`
-
-#### Do I have to know Linux to use Qubes?
-`answer:`
-
-#### Q: What is "a qube" and why are they special? 
-`answer:` Qubes OS is an operating system built out of securely-isolated compartments called _qubes_. For example, you might have a work qube, a personal qube, a banking qube, a web browsing qube, and so on. You can have as many qubes as you want! Most of the time, you’ll be using an app qube, which is a qube intended for running software programs like web browsers, email clients, and word processors. 
-
-Each app qube is based on another type of qube called a template. More than one qube can be based on the same template. Importantly, a qube cannot modify its template in any way. This means that, if a qube is ever compromised, its template and any other qubes based on that template will remain safe. This is what makes Qubes OS so secure. Even if an attack is successful, the damage is limited to a single qube. Continue reading about [Qubes OS Basics](https://www.qubes-os.org/doc/getting-started/#the-basics). `/verbatim, from ADW composed section on "Introduction > Getting Started" page`
-
-#### How can I be assured a version is fully stable?
-`answer:`
-
-#### Does Qubes allow multiple user accounts on one machine?
+#### Are there tutorials or step-by-step guides?
 `answer:`
 
 #### I need help troubleshooting a problem...
 `answer:`
 
-#### Are there tutorials or step-by-step guides?
+#### Why does my network adapter not work?
 `answer:`
 
-#### Why is dom0 so old?
+#### Q: Why is Qubes so slow and how can I make it faster?
+`answer:` tbd
+
+#### Fullscreen Firefox is frozen, help?
 `answer:`
 
-#### Can I run applications like games, that require hardware acceleration?
+#### How do I play video files?
+`answer:`
+
+#### How can I get my keyboard layout settings to behave correctly?
+`answer:`
+
+#### <strike>Could you please make my preference the default?</strike>
+`answer:` [This answer](https://www.qubes-os.org/faq/#could-you-please-make-my-preference-the-default) is horribly scolding and just awful sounding. Might we perhaps this question?
+
+#### I see a “Failed to start Load Kernel Modules” message on boot, help?
+`answer:`
+
+#### I installed software in a qube, and it’s gone after restarting. Why?
+`answer:`
+
+#### I cannot get my keyboard layout settings to behave correctly, help?
+`answer:`
+
+#### I tried to install a template, it says no match is found. Why?
+`answer:`
+
+#### How do I run a Windows HVM in non-seamless mode (i.e., as a single window)?
+`answer:`
+
+#### I have weird graphics glitches like the screen turning partially black.
 `answer:`
 
 ## Hardware
@@ -331,10 +341,10 @@ We realize the chain of revenue and ownership and licensing all tied to GitHub's
 `answer:` 
 
 #### Is "x" thing compatible with "y" version? 
-`answer:` 
+`answer:` —per Andrew tip, say something here that points users to version-specific questions in technical FAQ in the docs—
 
 #### ...and much, much more! 
-`answer:` 
+`answer:` —per Andrew tip, advanced dev/contrib content should direct to a technical/contributor FAQ in the docs—
 
 
 ---------
