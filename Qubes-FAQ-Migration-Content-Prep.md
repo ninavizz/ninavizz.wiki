@@ -1,15 +1,14 @@
 ### General
 | · | · |
 | --- | --- |
-| What is Qubes OS?                                               | How often are new versions of Qubes released?          |
-| Why is OS security important?                                   | Is Qubes really free?   |
-| What is the main concept behind Qubes?                          | I'd love to contribute, how can I get involved?         |
-| What is the main concept behind Qubes?                          | I saw a video or read an article about a new feature. When will it be available?    |                       
-| How is Qubes unique among other security solutions? `(1)`       | Could small monthly donations help?  | 
-| Is Qubes just another Linux distribution?                       | Can I pay to have a specific feature developed?              |
-| ...                                                           | Can't Qubes just get venture funding?                        |
-| What is "a qube" and why are they special?                    | I want to bring Qubes to my business, but don't know how.      | 
-| What do all these terms mean, I'm feeling lost...               | ..    |
+| What is Qubes OS?                                               | Is Qubes really free?        |
+| Why is OS security important?                                   | I'd love to contribute, how can I get involved?      |
+| What is the main concept behind Qubes?                          | I saw a video or read an article about a new feature. When will it be available? |
+| How is Qubes unique among other security solutions? `(1)`       | Could small monthly donations help?        |                       
+| Is Qubes just another Linux distribution?               | Can I pay to have a specific feature developed?    | 
+| What is "a qube" and why are they special?              | Can't Qubes just get venture funding?              |
+| What do all these terms mean, I'm feeling lost...       | I want to bring Qubes to my business, but don't know how.  |
+| How often are new versions of Qubes released?           | ..  | 
 > `1: condense "How is Qubes unique among..." answer, and "What about other approaches to security" answer`
 
 ### Security & Privacy
