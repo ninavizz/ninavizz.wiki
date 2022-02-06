@@ -1,7 +1,7 @@
 ### General
 | · | · |
 | --- | --- |
-| What is Qubes OS?                                               | I saw a video or read an article about a new feature. When will it be available?                    | 
+| [What is Qubes OS?](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#q-what-is-qubes-os)                                               | I saw a video or read an article about a new feature. When will it be available?                    | 
 | Why is OS security important?                                   | Is Qubes really free?                                        |
 | What is the main concept behind Qubes?                          | I'd love to contribute, how can I get involved?              |                       
 | What is "a qube" and why are they special?                      | When will Qubes prioritize usability?                        | 
@@ -58,7 +58,9 @@
 
 ## General
 #### Q: What is Qubes OS?
-`answer:` Qubes OS is a security-oriented, multi-environment operating system (OS). The most common operating systems today are Windows, Mac, and various flavors of Linux such as Ubuntu, Fedora, and Debian—each called a [distribution (or, "a distro").](https://en.wikipedia.org/wiki/Linux_distribution). It began in 2012 as a research project by Joanna Rutkowska, and is today maintained by Invisible Things Lab GmbH and published under a YYYx123 license. Today over 30,000 security enthusiasts, researchers, journalists, and human rights defenders around the world use Qubes OS. `/nina — existing answer felt incomplete and spoke to contradictory audiences`
+`answer:` Qubes OS is a security-oriented, multi-environment operating system (OS). 
+
+The most common operating systems today are Windows, Mac, and various flavors of Linux such as Ubuntu, Fedora, and Debian—each called a [distribution (or, "a distro")](https://en.wikipedia.org/wiki/Linux_distribution). Qubes began development in 2012 as an independent research project by Joanna Rutkowska. Today, Qubes is maintained by the security consultancy founded by Joanna, Invisible Things Lab GmbH, and is published under a YYYx123 license. Today over 30,000 security enthusiasts, researchers, journalists, and human rights defenders around the world use Qubes OS. `/nina — existing answer felt incomplete and spoke to contradictory audiences`
 
 #### Why is OS security important?   
 `answer:` Most people use an operating system like Windows or macOS on their desktop and laptop computers. These OSes are popular because they tend to be easy to use and usually come pre-installed on the computers people buy. However, they present problems when it comes to security. For example, you might open an innocent-looking email attachment or website, not realizing that you’re actually allowing malware (malicious software) to run on your computer. Depending on what kind of malware it is, it might do anything from showing you unwanted advertisements to logging your keystrokes to taking over your entire computer. This could jeopardize all the information stored on or accessed by this computer, such as health records, confidential communications, or thoughts written in a private journal. Malware can also interfere with the activities you perform with your computer. For example, if you use your computer to conduct financial transactions, the malware might allow its creator to make fraudulent transactions in your name. `/production-verbatim`
@@ -82,13 +84,17 @@ Each app qube is based on another type of qube called a template. More than one 
 `answer:` If you really want to call it a distribution, then it’s more of a “Xen distribution” than a Linux one. But Qubes is much more than just Xen packaging. It has its own VM management infrastructure, with support for template VMs, centralized VM updating, etc. It also has a very unique GUI virtualization infrastructure. `/production-verbatim`
 
 #### How often are new versions of Qubes released?
-`answer:`
+`answer:`Various security and stability updates are published on an as-needed, regular basis—as often as daily, though usually monthly. The release schedules of Template distributions and other external utilities, is a lot of what dictates that schedule. Sometimes enhancements are bundled into those releases—it all depends on which features are available to be released, and when. Many features are more time intensive to QA and stabilize, than others. 
+
+A new numbered release for Qubes OS is cut for deploying new user-facing components, significant functional updates, or major architectural changes. Qubes 3.2 was released in September 2016. The next major release was 4.0, in March of 2018. The next major release, was Qubes 4.1 was officially released in February of 2022. 
+
+Unfortunately, much of this comes down to simple resourcing availability. Our core team is small, and unlike projects such as Signal and Ubuntu, Qubes OS does not have millions of dollars to fund many full-time, dedicated maintainers. Of course we'd love to change that, and would significantly hasten the pace of our development and release schedule, if we could. Until then, we are deeply grateful to our small army of volunteer contributors that make PRs, PR reviews, keeping our documentation current, managing our user community, and so much more, possible. `/nina`
 
 #### What do all these terms mean, I'm feeling lost... 
-`answer:`
+`answer:`Everybody has to start somewhere! Our [glossary of terms](https://www.qubes-os.org/doc/glossary/) is still very much a work in progress, but has been thoughtfully developed over the past 10 years by many volunteers. If you don't see something in our glossary or still have questions after consulting an answer, our [user community](https://www.qubes-os.org/support/#i-didnt-find-a-solution-or-an-answer) has many friendly folks available to answer questions. If you are able to note that you checked the glossary but were unable to find an answer, someone may even think to update it to satisfy the curiosity of the next person. `/nina, ehh`
 
-#### I saw a video or read an article about a new feature. When will it be available?
-`answer:`
+#### I saw a video or read an article about a cool new feature. When will it be available?
+`answer:`We'd love to have a date to report, but with our team as small as it is and kept on their toes addressing ongoing security needs, we never can say for certain. Often our estimates land horribly tardy, which dissappoints our users more than we are comfortable with. So, in the spirit of under-promise and over-deliver, we ask folks to patiently await an announcement, and to trust that we do deploy things we know our users are excited to get, just as soon as they are reliably stable (for dozens of hardware configurations, template versions, etc). `/nina`
 
 #### Is Qubes really free?
 `answer:` Qubes is free and open-source software. This means that everyone is free to use, copy, and change the software in any way. "Free" speaks to copyright and ownership concepts, and the freedom for any skilled coder to do anything they desire with code. Qubes is also free of charge to anyone that wants to download and use it. Invisible Things Lab GmbH is the business entity that maintains and licenses Qubes OS. The open source license Qubes OS is published under, is a YYYx123 license.
@@ -108,14 +114,36 @@ The source code for Qubes is also openly available, so that anyone can contribut
 `answer:`
 
 #### Would a small monthly donation help?
-`answer:`
+`answer:`Absolutely! Qubes OS is currently funded by scores of "small monthly donors" via our page on Open Collective. In fact, these small sustaining donations really do add-up, and have made hiring occasional freelancers for QA, UX, and development help, an opportunity we could not otherwise afford. `needs more
 
 #### I want to bring Qubes to my business, but don't know how.
 `answer:`
 
 
 ## Using Qubes
-—tbd—
+#### A question is asked, here
+`answer:`
+
+#### A question is asked, here
+`answer:`
+
+#### A question is asked, here
+`answer:`
+
+#### A question is asked, here
+`answer:`
+
+#### A question is asked, here
+`answer:`
+
+#### A question is asked, here
+`answer:`
+
+#### A question is asked, here
+`answer:`
+
+#### A question is asked, here
+`answer:`
 
 ## Security & Privacy
 —tbd—
