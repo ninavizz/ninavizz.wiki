@@ -5,7 +5,7 @@
 | Why is OS security important?                                     | I saw a video or read an article about a new feature. When will it be available?               |
 | What is the main concept behind Qubes?                            | Is Qubes just another Linux distribution?                |
 | What is "a qube" and why are they special?                        | How often are there new versions of Qubes?               | 
-| How is Qubes unique among other security solutions? `(1)`         | Is Qubes really free? How do you pay people to make it?  |
+| How is Qubes unique among other security solutions? `(1)`         | Is Qubes really free?   |
 | What do all these terms mean, I'm feeling lost                    | I have an idea, want to report a problem, or want to volunteer to contribute!  |
 > `1: condense "How is Qubes unique among..." answer, and "What about other approaches to security" answer`
 >
