@@ -1,6 +1,6 @@
 NOTE: The below is very in-progress. It is only the content & content ordering, intended to display on a page that would be styled to [this Figma prototype.](https://www.figma.com/proto/oMjfKRg1Vjc8NeRF11j2rU/2021-Site-Improvements?page-id=656%3A1391&node-id=784%3A2550&viewport=241%2C48%2C0.5&scaling=scale-down&starting-point-node-id=656%3A1398).
 
-### General
+### [General](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general-1)
 | · | · |
 | --- | --- |
 | What is Qubes OS?                                               | Is Qubes really free?        |
@@ -13,12 +13,12 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 | How often are new versions of Qubes released?           | xx  | 
 > `1: condense "How is Qubes unique among..." answer, and "What about other approaches to security" answer`
 
-### Security & Privacy
+### [Security & Privacy](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#security--privacy-1)
 | · | · |
 | --- | --- |
 | Why should I trust this website?                           |  What does it mean to "Distrust The Infrastructure?"  |
 | Why doesn't this website have security Feature "x"?        |  Does Qubes use full disk encryption (FDE)?  |
-| How does Qubes OS provide security?                        |  How is Qubes affected by Xen Security Advisories (XSAs)?  |
+| How does Qubes OS provide security?                        |  <strike>How is Qubes affected by Xen Security Advisories (XSAs)?</strike>  |
 | How does Qubes OS provide privacy? `(2)`                   |  What about safe languages and formally verified microkernels?  |
 | Aren't antivirus programs and firewalls enough?            |  What is a DMA attack?  |
 >`2: condense "So what about Non Whonix qubes?" answer into this one`
@@ -33,7 +33,7 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 | What is "a qube" and why are they special?       | Can I install Qubes in a virtual machine (e.g., on VMware)?  |
 | Are there tutorials or step-by-step guides? | xx |
 
-### Hardware Requirements
+### [Hardware Requirements](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#hardware)
 | · | · |
 | --- | --- |
 | What are the system requirements for Qubes?                   |  Is there a machine I can just go into a store and buy, that will work? |
@@ -43,7 +43,7 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 | How much  memory is recommended for Qubes?                    |  Why is VT-d/ADM-Vi/AMD IOMMU important? |
 | How much disk space does each qube require?                   |  tbd |
 
-### Using Qubes
+### [Using Qubes](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#using-qubes-1)
 | · | · |
 | --- | --- |
 | Are there tutorials or step-by-step guides?   | I see a “Failed to start Load Kernel Modules” message on boot |
@@ -71,7 +71,7 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 | How can I update my apps? | xx |
 | xx | xx |
 
-### Architecture
+### [Architecture](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#architecture-1)
 | · | · |
 | --- | --- |
 | Why does Qubes use virtualization?                  |  Why passwordless sudo? 
@@ -80,7 +80,7 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 | Why does Qubes use Xen instead of KVM or another hypervisor?  | How does Qubes compare to running VMs in a conventional OS? |
 | What about this other/new (micro)kernel/hypervisor?  | How does Qubes compare to using a separate physical machine? |
 
-### Development
+### [Development](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#development-1)
 | · | · |
 | --- | --- |
 | Why do you use GitHub? | Do you have a bug bounty program? |
@@ -91,17 +91,21 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 | I found an error in the docs, what do I do?  | Is "x" thing compatible with "y" version?  |
 | Are there restrictions on the software that the Qubes developers are willing to use? | Much, much more... |
 
-## General
+## General — [TOP](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general)
 #### Q: What is Qubes OS?
 `answer:` Qubes OS is a security-oriented, multi-environment operating system (OS). 
 
 The most common operating systems today are Windows, Mac, and various flavors of Linux such as Ubuntu, Fedora, and Debian—each called a [distribution (or, "a distro")](https://en.wikipedia.org/wiki/Linux_distribution). Qubes began development in 2012 as an independent research project by Joanna Rutkowska. Today, Qubes is maintained by the security consultancy founded by Joanna, Invisible Things Lab GmbH, and is published under a YYYx123 license. Today over 30,000 security enthusiasts, researchers, journalists, and human rights defenders around the world use Qubes OS. `/nina — existing answer felt incomplete and spoke to contradictory audiences`
 
-#### Why is OS security important?   
-`answer:` Most people use an operating system like Windows or macOS on their desktop and laptop computers. These OSes are popular because they tend to be easy to use and usually come pre-installed on the computers people buy. However, they present problems when it comes to security. For example, you might open an innocent-looking email attachment or website, not realizing that you’re actually allowing malware (malicious software) to run on your computer. Depending on what kind of malware it is, it might do anything from showing you unwanted advertisements to logging your keystrokes to taking over your entire computer. This could jeopardize all the information stored on or accessed by this computer, such as health records, confidential communications, or thoughts written in a private journal. Malware can also interfere with the activities you perform with your computer. For example, if you use your computer to conduct financial transactions, the malware might allow its creator to make fraudulent transactions in your name. `/production-verbatim`
+#### Q: What is "a qube" and what makes them special?
+`answer:` tbd, copy from docs question
 
 #### Q: What is the main concept behind Qubes? 
 `answer:` To deliver security on the “Security by [Compartmentalization](https://en.wikipedia.org/wiki/Compartmentalization_(information_security)) (or Isolation)” principle. `/production, with minor nina edits`
+
+#### Why is OS security important?   
+`answer:` Most people use an operating system like Windows or macOS on their desktop and laptop computers. These OSes are popular because they tend to be easy to use and usually come pre-installed on the computers people buy. However, they present problems when it comes to security. For example, you might open an innocent-looking email attachment or website, not realizing that you’re actually allowing malware (malicious software) to run on your computer. Depending on what kind of malware it is, it might do anything from showing you unwanted advertisements to logging your keystrokes to taking over your entire computer. This could jeopardize all the information stored on or accessed by this computer, such as health records, confidential communications, or thoughts written in a private journal. Malware can also interfere with the activities you perform with your computer. For example, if you use your computer to conduct financial transactions, the malware might allow its creator to make fraudulent transactions in your name. `/production-verbatim`
+
 
 #### How is Qubes unique different from other security solutions?
 `answer:` In 2012, security researcher and Qubes OS founder Joanna Rutkowska, wrote: 
@@ -146,7 +150,7 @@ The source code for Qubes is also openly available, so that anyone can contribut
 `answer:` —tbd—
 
 
-## Security & Privacy
+## Security & Privacy — [TOP](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general)
 #### Why should I trust this website?
 `answer:` —— `/production-verbatim`
 
@@ -170,8 +174,8 @@ A core tenet of the Qubes philosophy is “distrust the infrastructure,” where
 
 Users can never fully control all the infrastructure they rely upon, and they can never fully trust all the entities who do control it. Therefore, we believe the best solution is not to attempt to make the infrastructure trustworthy, but instead to concentrate on solutions that obviate the need to do so. We believe that many attempts to make the infrastructure appear trustworthy actually provide only the illusion of security and are ultimately a disservice to real users. Since we don’t want to encourage or endorse this, we make our distrust of the infrastructure explicit. `/production-verbatim`
 
-#### How is Qubes affected by Xen Security Advisories (XSAs)?
-`answer:`
+#### <strike>How is Qubes affected by Xen Security Advisories (XSAs)?</strike>
+`answer:` Live answer goes to to dead link. 
 
 #### What about safe languages and formally verified microkernels?
 `answer:`
@@ -179,8 +183,35 @@ Users can never fully control all the infrastructure they rely upon, and they ca
 #### What is a DMA attack?
 `answer:`
 
+## Getting Started With Qubes — [TOP](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general)
+#### How can I get Qubes?
+`answer:`
 
-## Using Qubes
+#### What do I need to run Qubes?
+`answer:`
+
+#### Do I have to know Linux to use Qubes?
+`answer:`
+
+#### What is a terminal?
+`answer:`
+
+#### Is there a guide to step me through installation?
+`answer:`
+
+#### Does Qubes allow multiple user accounts on one machine?
+`answer:`
+
+#### Can I install Qubes OS together with other operating system (dual-boot/multi-boot)?
+`answer:`
+
+#### Can I run applications like games, that require hardware acceleration?
+`answer:`
+
+#### Can I install Qubes in a virtual machine (e.g., on VMware)?
+`answer:`
+
+## Using Qubes — [TOP](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general)
 #### Are there tutorials or step-by-step guides?
 `answer:`
 
@@ -203,7 +234,7 @@ Users can never fully control all the infrastructure they rely upon, and they ca
 `answer:`
 
 #### <strike>Could you please make my preference the default?</strike>
-`answer:` [This answer](https://www.qubes-os.org/faq/#could-you-please-make-my-preference-the-default) is horribly scolding and just awful sounding. Might we perhaps this question?
+`answer:` [This answer](https://www.qubes-os.org/faq/#could-you-please-make-my-preference-the-default) is scolding and just awful sounding. Might we perhaps this question?
 
 #### I see a “Failed to start Load Kernel Modules” message on boot, help?
 `answer:`
@@ -223,7 +254,7 @@ Users can never fully control all the infrastructure they rely upon, and they ca
 #### I have weird graphics glitches like the screen turning partially black.
 `answer:`
 
-## Hardware
+## Hardware — [TOP](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general)
 #### What are the system requirements for Qubes?
 `answer:`
 
@@ -257,8 +288,7 @@ Users can never fully control all the infrastructure they rely upon, and they ca
 #### Why is VT-d/ADM-Vi/AMD IOMMU important?
 `answer:`
 
-
-## Architecture
+## Architecture — [TOP](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general)
 #### Why does Qubes use virtualization?
 `answer:` We believe that this is currently the only practically viable approach to implementing strong isolation while simultaneously providing compatibility with existing applications and drivers.
 
@@ -297,7 +327,7 @@ Stub domains - HVMs                        | PV   |
 #### How does Qubes compare to using a separate physical machine?
 `answer:`
 
-## Development
+## Development — [TOP](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general)
 
 #### Why do you use GitHub?
 `answer:` First and foremost: We've been here for years, and we're a tiny team stretched very lean. Second, we [distrust the infrastructure](https://www.qubes-os.org/faq/#what-does-it-mean-to-distrust-the-infrastructure), including GitHub (though there [are aspects](https://github.com/QubesOS/qubes-issues/issues/3958) we’re still working on).
