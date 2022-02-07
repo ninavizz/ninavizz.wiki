@@ -46,12 +46,12 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 ### Using Qubes
 | · | · |
 | --- | --- |
-| I need help troubleshooting a problem...   | I see a “Failed to start Load Kernel Modules” message on boot |
-| Are there tutorials or step-by-step guides? | I installed software in a qube, and it’s gone after restarting. Why? |
-| Why does my network adapter not work? | I cannot get my keyboard layout settings to behave correctly? |
+| Are there tutorials or step-by-step guides?   | I see a “Failed to start Load Kernel Modules” message on boot |
+| I need help troubleshooting a problem... | I installed software in a qube, and it’s gone after restarting. Why? |
+| How do I play video files? | I cannot get my keyboard layout settings to behave correctly? |
 | Why is Qubes so slow and how can I make it faster? | I tried to install a template, it says no match is found. Why? |
-| Fullscreen Firefox is frozen. | xx  |
-| How do I play video files? | How do I run a Windows HVM in non-seamless mode (i.e., as a single window)? |
+| Why does my network adapter not work? | xx  |
+| Firefox is stuck in full-screen... | How do I run a Windows HVM in non-seamless mode (i.e., as a single window)? |
 | How can I get my keyboard layout settings to behave correctly? | I have weird graphics glitches like the screen turning partially black. |
 | <strike>Could you please make my preference the default?</strike> | xx |
 
