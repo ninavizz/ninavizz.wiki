@@ -1,5 +1,7 @@
 NOTE: The below is very in-progress. It is only the content & content ordering, intended to display on a page that would be styled to [this Figma prototype.](https://www.figma.com/proto/oMjfKRg1Vjc8NeRF11j2rU/2021-Site-Improvements?page-id=656%3A1391&node-id=784%3A2550&viewport=241%2C48%2C0.5&scaling=scale-down&starting-point-node-id=656%3A1398).
 
+Another NOTE: The "TOP" links on this page are just to ease navigation of this page in GitHub. The design factors the same basic functionality at the question level, which would have been unweildly, here.
+
 ### [General](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general--top)
 | · | · |
 | --- | --- |
