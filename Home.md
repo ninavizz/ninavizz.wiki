@@ -1,6 +1,6 @@
 Using this space to work on content for the Qubes FAQ page on the website. 
 
-This is the in-progress wiki page.
+This is the [in-progress wiki page](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep).
 
 Some editorial principles I've been following & trends/remediations I've also been embracing...
 1. **Many of the live FAQs today, appear to have been written many years ago**, when the primary audience for this site were folks interested in ≤3.0. Most of those folks were infosec folks; and as Qubes has aged, its audience has widened. 
