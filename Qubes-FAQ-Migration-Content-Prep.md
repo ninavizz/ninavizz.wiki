@@ -1,6 +1,6 @@
 NOTE: The below is very in-progress. It is only the content & content ordering, intended to display on a page that would be styled to [this Figma prototype.](https://www.figma.com/proto/oMjfKRg1Vjc8NeRF11j2rU/2021-Site-Improvements?page-id=656%3A1391&node-id=784%3A2550&viewport=241%2C48%2C0.5&scaling=scale-down&starting-point-node-id=656%3A1398).
 
-### [General](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general-1)
+### [General](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general--top)
 | · | · |
 | --- | --- |
 | What is Qubes OS?                                               | Is Qubes really free?        |
@@ -13,7 +13,7 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 | How often are new versions of Qubes released?           | xx  | 
 > `1: condense "How is Qubes unique among..." answer, and "What about other approaches to security" answer`
 
-### [Security & Privacy](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#security--privacy-1)
+### [Security & Privacy](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#security--privacy--top)
 | · | · |
 | --- | --- |
 | Why should I trust this website?                           |  What does it mean to "Distrust The Infrastructure?"  |
@@ -23,7 +23,7 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 | Aren't antivirus programs and firewalls enough?            |  What is a DMA attack?  |
 >`2: condense "So what about Non Whonix qubes?" answer into this one`
 
-### Getting Started With Qubes
+### [Getting Started With Qubes](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#getting-started-with-qubes--top)
 | · | · |
 | --- | --- |
 | How can I get Qubes?                             | Does Qubes allow multiple user accounts on one machine?   |
@@ -33,7 +33,7 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 | What is "a qube" and why are they special?       | Can I install Qubes in a virtual machine (e.g., on VMware)?  |
 | Are there tutorials or step-by-step guides? | xx |
 
-### [Hardware Requirements](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#hardware)
+### [Hardware Requirements](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#hardware--top)
 | · | · |
 | --- | --- |
 | What are the system requirements for Qubes?                   |  Is there a machine I can just go into a store and buy, that will work? |
@@ -43,7 +43,7 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 | How much  memory is recommended for Qubes?                    |  Why is VT-d/ADM-Vi/AMD IOMMU important? |
 | How much disk space does each qube require?                   |  tbd |
 
-### [Using Qubes](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#using-qubes-1)
+### [Using Qubes](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#using-qubes--top)
 | · | · |
 | --- | --- |
 | Are there tutorials or step-by-step guides?   | I see a “Failed to start Load Kernel Modules” message on boot |
@@ -71,7 +71,7 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 | How can I update my apps? | xx |
 | xx | xx |
 
-### [Architecture](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#architecture-1)
+### [Architecture](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#architecture--top)
 | · | · |
 | --- | --- |
 | Why does Qubes use virtualization?                  |  Why passwordless sudo? 
@@ -80,7 +80,7 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 | Why does Qubes use Xen instead of KVM or another hypervisor?  | How does Qubes compare to running VMs in a conventional OS? |
 | What about this other/new (micro)kernel/hypervisor?  | How does Qubes compare to using a separate physical machine? |
 
-### [Development](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#development-1)
+### [Development](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#development--top)
 | · | · |
 | --- | --- |
 | Why do you use GitHub? | Do you have a bug bounty program? |
