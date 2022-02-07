@@ -20,7 +20,7 @@ Another NOTE: The "TOP" links on this page are just to ease navigation of this p
 | --- | --- |
 | Why should I trust this website?                           |  What does it mean to "Distrust The Infrastructure?"  |
 | Why doesn't this website have security Feature "x"?        |  Does Qubes use full disk encryption (FDE)?  |
-| How does Qubes OS provide security?                        |  <strike>How is Qubes affected by Xen Security Advisories (XSAs)?</strike>  |
+| How does Qubes OS provide security?                        |  How is Qubes affected by Xen Security Advisories (XSAs)?  |
 | How does Qubes OS provide privacy? `(2)`                   |  What about safe languages and formally verified microkernels?  |
 | Aren't antivirus programs and firewalls enough?            |  What is a DMA attack?  |
 >`2: condense "So what about Non Whonix qubes?" answer into this one`
@@ -172,8 +172,8 @@ A core tenet of the Qubes philosophy is “distrust the infrastructure,” where
 
 Users can never fully control all the infrastructure they rely upon, and they can never fully trust all the entities who do control it. Therefore, we believe the best solution is not to attempt to make the infrastructure trustworthy, but instead to concentrate on solutions that obviate the need to do so. We believe that many attempts to make the infrastructure appear trustworthy actually provide only the illusion of security and are ultimately a disservice to real users. Since we don’t want to encourage or endorse this, we make our distrust of the infrastructure explicit. `/production-verbatim`
 
-#### <strike>How is Qubes affected by Xen Security Advisories (XSAs)?</strike>
-`answer:` Live answer goes to to dead link. 
+#### How is Qubes affected by Xen Security Advisories (XSAs)?
+`answer:` The Qubes team pays close attention to Xen Security Advisories. Whenever Qubes is significantly affected by an XSA, a Qubes Security Bulletin (QSB) will be published, and a link to that bulletin is added to our XSA Tracker. Learn more about [XSAs and Qubes](https://www.qubes-os.org/security/xsa/). `/nina. Existing content directs to a dead link.`
 
 #### What about safe languages and formally verified microkernels?
 `answer:`
