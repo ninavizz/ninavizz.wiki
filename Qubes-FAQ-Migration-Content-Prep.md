@@ -48,8 +48,8 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 | --- | --- |
 | Are there tutorials or step-by-step guides?   | I see a “Failed to start Load Kernel Modules” message on boot |
 | I need help troubleshooting a problem... | I installed software in a qube, and it’s gone after restarting. Why? |
-| How do I play video files? | I cannot get my keyboard layout settings to behave correctly? |
-| Why is Qubes so slow and how can I make it faster? | I tried to install a template, it says no match is found. Why? |
+| How do I play video files? | xx |
+| Why is Qubes so slow and how can I make it faster? | xx |
 | Why does my network adapter not work? | xx  |
 | Firefox is stuck in full-screen... | How do I run a Windows HVM in non-seamless mode (i.e., as a single window)? |
 | How can I get my keyboard layout settings to behave correctly? | I have weird graphics glitches like the screen turning partially black. |
@@ -149,7 +149,6 @@ The source code for Qubes is also openly available, so that anyone can contribut
 #### I want to bring Qubes into my business, but don't know how.
 `answer:` —tbd—
 
-
 ## Security & Privacy — [TOP](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general)
 #### Why should I trust this website?
 `answer:` —— `/production-verbatim`
@@ -211,49 +210,6 @@ Users can never fully control all the infrastructure they rely upon, and they ca
 #### Can I install Qubes in a virtual machine (e.g., on VMware)?
 `answer:`
 
-## Using Qubes — [TOP](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general)
-#### Are there tutorials or step-by-step guides?
-`answer:`
-
-#### I need help troubleshooting a problem...
-`answer:`
-
-#### Why does my network adapter not work?
-`answer:`
-
-#### Q: Why is Qubes so slow and how can I make it faster?
-`answer:` tbd
-
-#### Fullscreen Firefox is frozen, help?
-`answer:`
-
-#### How do I play video files?
-`answer:`
-
-#### How can I get my keyboard layout settings to behave correctly?
-`answer:`
-
-#### <strike>Could you please make my preference the default?</strike>
-`answer:` [This answer](https://www.qubes-os.org/faq/#could-you-please-make-my-preference-the-default) is scolding and just awful sounding. Might we perhaps this question?
-
-#### I see a “Failed to start Load Kernel Modules” message on boot, help?
-`answer:`
-
-#### I installed software in a qube, and it’s gone after restarting. Why?
-`answer:`
-
-#### I cannot get my keyboard layout settings to behave correctly, help?
-`answer:`
-
-#### I tried to install a template, it says no match is found. Why?
-`answer:`
-
-#### How do I run a Windows HVM in non-seamless mode (i.e., as a single window)?
-`answer:`
-
-#### I have weird graphics glitches like the screen turning partially black.
-`answer:`
-
 ## Hardware — [TOP](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general)
 #### What are the system requirements for Qubes?
 `answer:`
@@ -287,6 +243,91 @@ Users can never fully control all the infrastructure they rely upon, and they ca
 
 #### Why is VT-d/ADM-Vi/AMD IOMMU important?
 `answer:`
+
+## Using Qubes — [TOP](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general)
+#### Are there tutorials or step-by-step guides?
+`answer:`
+
+#### I need help troubleshooting a problem...
+`answer:`
+
+#### How do I play video files?
+`answer:`
+
+#### Why is Qubes so slow and how can I make it faster?
+`answer:` tbd
+
+#### Why does my network adapter not work?
+`answer:`
+
+#### Firefox is stuck in full-screen, help?
+`answer:`
+
+#### How can I get my keyboard layout settings to behave correctly?
+`answer:`
+
+#### <strike>Could you please make my preference the default?</strike>
+`answer:` [This answer](https://www.qubes-os.org/faq/#could-you-please-make-my-preference-the-default) is scolding and just awful sounding. Might we perhaps this question?
+
+#### I see a “Failed to start Load Kernel Modules” message on boot, help?
+`answer:`
+
+#### I installed software in a qube, and it’s gone after restarting. Why?
+`answer:`
+
+#### I cannot get my keyboard layout settings to behave correctly, help?
+`answer:`
+
+#### How do I run a Windows HVM in non-seamless mode (i.e., as a single window)?
+`answer:`
+
+#### I have weird graphics glitches like the screen turning partially black.
+`answer:`
+
+## Using Devices In Qubes — [TOP](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general)
+#### How do I access an external USB drive?
+`answer:` 
+
+#### What is a "block device"?
+`answer:` 
+
+#### Can I rename my devices in Qubes?
+`answer:` 
+
+#### Can I set up devices to automatically attach when connected?
+`answer:` 
+
+#### My encrypted drive doesn’t appear in a Debian qube.
+`answer:` 
+
+#### I created a USB VM and assigned USB controllers to it. Now the USB VM won’t boot.
+`answer:` 
+
+#### I assigned a PCI device to a qube, then unassigned it/shut down the qube. Why isn’t the device available in dom0?
+`answer:` 
+
+#### How do I connect Bluetooth devices?
+`answer:` 
+
+## Updating Qubes — [TOP](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general)
+#### Does Qubes have its own updater app?
+`answer:` 
+
+#### How can I update my apps?
+`answer:`
+
+#### Why is dom0 so old?
+`answer:` 
+
+#### My qubes lost internet access after a template update. What should I do?
+`answer:`  
+
+#### My dom0 and/or template update stalls when attempting to update via the GUI tool. What should I do?
+`answer:` 
+
+#### Where did all these new qubes come from that open and close when I run updates—then, dissappear?
+`answer:` 
+
 
 ## Architecture — [TOP](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general)
 #### Why does Qubes use virtualization?
