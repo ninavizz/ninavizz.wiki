@@ -94,13 +94,13 @@ Another NOTE: The "TOP" links on this page are just to ease navigation of this p
 #### Q: What is Qubes OS?
 `answer:` Qubes OS is a security-oriented, multi-environment operating system (OS). 
 
-The most common operating systems today are single-environment systems such as Windows, Mac, and various flavors of Linux such as Ubuntu, Fedora, and Debian—each called a [distribution (or, "a distro")](https://en.wikipedia.org/wiki/Linux_distribution). Qubes OS is based off of the Xen hypervisor—a multi-environment system. `/nina — existing answer felt incomplete and spoke to contradictory audiences`
+The most common operating systems today are single-environment systems such as Windows, Mac, and various flavors of Linux such as Ubuntu, Fedora, and Debian, each called a [distribution (or, "a distro")](https://en.wikipedia.org/wiki/Linux_distribution). Qubes OS is based off of the Xen hypervisor—a multi-environment system. `/nina — existing answer felt incomplete and spoke to contradictory audiences`
 
 #### Q: What is "a qube" and what makes them special?
-`answer:` Qubes OS is an operating system built out of securely-isolated VMs we call qubes. Unlike regular VMs, qubes are securely isolated compartments within a hypervisor (a multi-environment system architecture) that each have unique inheritance and descendance properties. Additionally, security "policies" may be assigned to each qube that govern things like which qubes may share files among one another, receive an internet connection, route connections through a firewall qube, etc. All external devices can be staged on a USB qube before connecting with other qubes on a Qubes OS machine. `/nina`
+`answer:` Qubes OS is an operating system built out of securely-isolated VMs we call qubes. Unlike regular VMs, qubes are securely isolated compartments within a hypervisor (a multi-environment system architecture) that each have unique inheritance and descendance properties. The ecosystem of different qube types such as App qubes, Templates, Standalone qubes, and Service qubes, are all managed by an Admin qube (named dom0 in Qubes OS 4.1). Within this ecosystem of qubes, permissions known as "Policies" are also able to manage things we generally don't pay much attention to in regular operating systems—such as sharing files, internet connection routing, and staging USB devices. `/nina`
 
 #### Q: What is the main concept behind Qubes? 
-`answer:` To deliver security on the “Security by [Compartmentalization](https://en.wikipedia.org/wiki/Compartmentalization_(information_security)) (or Isolation)” principle. `/production, with minor nina edits`
+`answer:` To deliver security on the “Security by [Compartmentalization](https://en.wikipedia.org/wiki/Compartmentalization_(information_security)) (or Isolation)” principle. While regular hypervisors offer this, Qubes OS is additionally packed with features and capabilities to help users something something  `/production, with minor nina edits`
 
 #### Why is OS security important?   
 `answer:` Most people use an operating system like Windows or macOS on their desktop and laptop computers. These OSes are popular because they tend to be easy to use and usually come pre-installed on the computers people buy. However, they present problems when it comes to security.
