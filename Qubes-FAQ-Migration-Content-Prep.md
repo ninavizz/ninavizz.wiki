@@ -94,10 +94,10 @@ Another NOTE: The "TOP" links on this page are just to ease navigation of this p
 #### Q: What is Qubes OS?
 `answer:` Qubes OS is a security-oriented, multi-environment operating system (OS). 
 
-The most common operating systems today are Windows, Mac, and various flavors of Linux such as Ubuntu, Fedora, and Debian—each called a [distribution (or, "a distro")](https://en.wikipedia.org/wiki/Linux_distribution).  `/nina — existing answer felt incomplete and spoke to contradictory audiences`
+The most common operating systems today are single-environment systems such as Windows, Mac, and various flavors of Linux such as Ubuntu, Fedora, and Debian—each called a [distribution (or, "a distro")](https://en.wikipedia.org/wiki/Linux_distribution). Qubes OS is based off of the Xen hypervisor—a multi-environment system. `/nina — existing answer felt incomplete and spoke to contradictory audiences`
 
 #### Q: What is "a qube" and what makes them special?
-`answer:` Qubes OS is an operating system built out of securely-isolated VMs we call qubes. Unlike regular VMs, qubes are securely isolated compartments within a hypervisor (a multi-environment system architecture) that each have unique inheretance and descendance properties. Additionally, security "policies" may be assigned to each qube that govern things like which qubes may share files among one another, recieve an internet connection, route connections through a firewall qube, etc. All external devices can be staged on a USB qube before connecting with other qubes on a Qubes OS machine. `/nina`
+`answer:` Qubes OS is an operating system built out of securely-isolated VMs we call qubes. Unlike regular VMs, qubes are securely isolated compartments within a hypervisor (a multi-environment system architecture) that each have unique inheritance and descendance properties. Additionally, security "policies" may be assigned to each qube that govern things like which qubes may share files among one another, receive an internet connection, route connections through a firewall qube, etc. All external devices can be staged on a USB qube before connecting with other qubes on a Qubes OS machine. `/nina`
 
 #### Q: What is the main concept behind Qubes? 
 `answer:` To deliver security on the “Security by [Compartmentalization](https://en.wikipedia.org/wiki/Compartmentalization_(information_security)) (or Isolation)” principle. `/production, with minor nina edits`
