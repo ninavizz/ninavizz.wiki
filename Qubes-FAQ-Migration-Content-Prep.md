@@ -46,16 +46,14 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 ### [Using Qubes](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#using-qubes--top)
 | · | · |
 | --- | --- |
-| Are there tutorials or step-by-step guides?   | I see a “Failed to start Load Kernel Modules” message on boot |
-| I need help troubleshooting a problem... | I installed software in a qube, and it’s gone after restarting. Why? |
-| How do I play video files? | xx |
-| Why is Qubes so slow and how can I make it faster? | xx |
-| Why does my network adapter not work? | xx  |
-| Firefox is stuck in full-screen... | How do I run a Windows HVM in non-seamless mode (i.e., as a single window)? |
-| How can I get my keyboard layout settings to behave correctly? | I have weird graphics glitches like the screen turning partially black. |
-| <strike>Could you please make my preference the default?</strike> | xx |
+| Are there tutorials or step-by-step guides?   | How can I get my keyboard layout settings to behave correctly? |
+| I need help troubleshooting a problem... | I see a “Failed to start Load Kernel Modules” message on boot? |
+| How do I play video files? | I installed software in a qube, and it’s gone after restarting. Why? |
+| Why is Qubes so slow and how can I make it faster? | How do I run a Windows HVM in non-seamless mode (i.e., as a single window)? |
+| Why does my network adapter not work? | I have weird graphics glitches like the screen turning partially black.  |
+| Firefox is stuck in full-screen... | <strike>Could you please make my preference the default?</strike> |
 
-### Using Devices In Qubes
+### [Using Devices In Qubes](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#using-devices-in-qubes--top)
 | · | · |
 | --- | --- |
 | How do I access an external USB drive? | My encrypted drive doesn’t appear in a Debian qube. |
@@ -63,13 +61,12 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 | Can I rename my devices in Qubes? | I assigned a PCI device to a qube, then unassigned it/shut down the qube. Why isn’t the device available in dom0? |
 | Can I set up devices to automatically attach when connected? | How do I connect Bluetooth devices? |
 
-### Updating Qubes
+### [Updating Qubes](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#updating-qubes--top)
 | · | · |
 | --- | --- |
-| Why is dom0 so old? | My dom0 and/or template update stalls when attempting to update via the GUI tool. What should I do? |
-| My qubes lost internet access after a template update. What should I do? | Where did all these new qubes come from that open and close and then disappear when running updates? |
-| How can I update my apps? | xx |
-| xx | xx |
+| Does Qubes have its own updater app? | My qubes lost internet access after a template update. What should I do? |
+| How can I update my apps? | My dom0 and/or template update stalls when attempting to update via the GUI tool. What should I do? |
+| Why is dom0 so old? | Where did all these new qubes come from that open and close when I run updates—then, dissappear? |
 
 ### [Architecture](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#architecture--top)
 | · | · |
