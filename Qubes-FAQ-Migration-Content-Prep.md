@@ -2,6 +2,8 @@ NOTE: The below is very in-progress. It is only the content & content ordering, 
 
 Another NOTE: The "TOP" links on this page are just to ease navigation of this page in GitHub. The design factors the same basic functionality at the question level, which would have been unweildly, here.
 
+---
+
 ### [General](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general--top)
 | · | · |
 | --- | --- |
