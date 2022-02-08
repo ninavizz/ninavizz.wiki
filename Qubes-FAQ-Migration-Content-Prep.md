@@ -131,7 +131,7 @@ Unfortunately, much of what may seem like huge gaps of time between releases, co
 #### I saw a video or read an article about a cool new feature. When will it be available?
 `answer:`We'd love to have a date to report, but with our team as small as it is and kept on their toes addressing ongoing security needs, we never can say for certain. Often our estimates land horribly tardy, which disappoints our users more than we are comfortable with. So, in the spirit of under-promise and over-deliver, we ask folks to patiently await an announcement, and to trust that we do deploy things we know our users are excited to get, just as soon as they are reliably stable (for dozens of hardware configurations, template versions, etc). `/nina`
 
-#### How many people really use Qubes? 
+#### How many people use Qubes? 
 `answer:` Upwards of 40,000 users are estimtated to be using Qubes, as of 2022. We track the number of unique IPv4 addresses that connect to the Qubes update servers each month, and have a formula for estimating the number of Tor users doing the same through Whonix. Our methodology is explained in further detail on our [Statistics page](https://www.qubes-os.org/statistics/).
 
 #### Is Qubes really free?
@@ -161,10 +161,10 @@ The source code for Qubes is also openly available, so that anyone can contribut
 #### Why doesn't this website have security Feature "x"?
 `answer:`
 
-#### How does Qubes OS provide security?
+#### How does Qubes provide security?
 `answer:`
 
-#### How does Qubes OS provide privacy?
+#### How does Qubes provide privacy?
 `answer:`
 
 #### Aren't antivirus programs and firewalls enough?
