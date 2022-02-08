@@ -14,7 +14,7 @@ Another NOTE: The "TOP" links on this page are just to ease navigation of this p
 | How is Qubes unique among other security solutions?               | Can I pay to have a specific feature developed?    | 
 | Is Qubes just another Linux distribution?              | Can't Qubes just get venture funding?              |
 | What do all these terms mean, I'm feeling lost...       | I want to bring Qubes to my business, but don't know how.  |
-| How often are new versions of Qubes released?           | xx  | 
+| How often are new versions of Qubes released?           | Is "x" version of Foo compatible with "y" version of Qubes?  | 
 > `1: condense "How is Qubes unique among..." answer, and "What about other approaches to security" answer`
 
 ### [Security & Privacy](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#security--privacy--top)
@@ -109,7 +109,6 @@ The most common operating systems today are single-environment systems such as W
 
 For example, you might open an innocent-looking email attachment or website, not realizing that you’re actually allowing malware (malicious software) to run on your computer. Depending on what kind of malware it is, it might do anything from showing you unwanted advertisements to logging your keystrokes to taking over your entire computer. Malware is only one kind of an exploit, however; there are books and entire websites devoted to OS security. `/nina, edited from production`
 
-
 #### How is Qubes unique different from other security solutions?
 `answer:` In 2012, security researcher and Qubes OS founder Joanna Rutkowska, wrote: 
 > First, if you use Xorg or similar X-based server as your GUI server, and this is what nearly all Linux, and most of the other non-Windows OSes use, then you don't have any form of GUI-level isolation, which is essential for a desktop system. I wrote more about this surprising problem some time ago. Proper GUI-level isolation was one of the main goals for Qubes.
@@ -151,6 +150,9 @@ The source code for Qubes is also openly available, so that anyone can contribut
 
 #### I want to bring Qubes into my business, but don't know how.
 `answer:` —tbd—
+
+#### Is "x" version of Foo compatible with "y" version of Qubes? 
+`answer:` 4+ very different versions of Qubes OS now having been deployed, we are unable to speak to technical specifics at this level of detail, sustainably, in our regular FAQ. Please consult [Qubes Documentation](https://www.qubes-os.org/doc/) or [Release Notes](https://www.qubes-os.org/downloads/) specific to the version of Qubes OS you have questions about, for release-specific compatability inquiries. 
 
 ## Security & Privacy — [TOP](https://github.com/ninavizz/ninavizz/wiki/Qubes-FAQ-Migration-Content-Prep#general)
 #### Why should I trust this website?
